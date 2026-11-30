@@ -4,10 +4,10 @@
   <h1>Agentic AI OSINT</h1>
   <p>Open-source skills, plugins, MCP servers, and AI-agent integrations for investigative work.</p>
   <p>
-    <img alt="Total projects: 133" src="https://img.shields.io/badge/total_projects-133-bf8700?style=flat-square">
+    <img alt="Total projects: 132" src="https://img.shields.io/badge/total_projects-132-bf8700?style=flat-square">
     <img alt="MCP integrations: 61" src="https://img.shields.io/badge/MCP_integrations-61-0969da?style=flat-square">
     <img alt="Skill integrations: 54" src="https://img.shields.io/badge/skill_integrations-54-8250df?style=flat-square">
-    <img alt="Last update: 2026-11-23" src="https://img.shields.io/badge/last_update-2026--11--23-1f883d?style=flat-square">
+    <img alt="Last update: 2026-11-30" src="https://img.shields.io/badge/last_update-2026--11--30-1f883d?style=flat-square">
   </p>
   <p><a href="README.md">Awesome OSINT Repositories</a> · <a href="INPUTS.md">Tools by Target Input</a> · <a href="EMERGING.md">Emerging Projects</a> · <strong><a href="AGENTIC.md">Agentic AI OSINT</a></strong> · <a href="TIMELINE.md">Catalogue Timeline</a> · <a href="osint-repositories.csv">Repository Database CSV</a></p>
 </div>
@@ -37,10 +37,10 @@ This view contains implementation-bearing repositories that expose investigative
 - [Dark Web](#dark-web) <sup>2 projects</sup>
 - [Threat Intelligence](#threat-intelligence) <sup>10 projects</sup>
 - [Documents & Records](#documents-records) <sup>21 projects</sup>
-- [Geolocation](#geolocation) <sup>6 projects</sup>
+- [Geolocation](#geolocation) <sup>5 projects</sup>
 - [Investigation](#investigation) <sup>18 projects</sup>
 - [Catalogue timeline](TIMELINE.md)
-- [Complete repository database (CSV)](osint-repositories.csv) <sup>489 unique repositories</sup>
+- [Complete repository database (CSV)](osint-repositories.csv) <sup>487 unique repositories</sup>
 
 ---
 
@@ -52,9 +52,9 @@ Tools centered on people, names, contact identifiers, and identity resolution.
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [OSINT Skill](https://github.com/smixs/osint-skill) | Name | Multiple / configurable agents | Runs phased people research with source grading, correlation, and report generation. | 2026-03-10 | 2026-03-10 | ⭐ 170 |
-| [OSINT AI Agent](https://github.com/sumba101/OSINT-AI-Agent) | Name; Username; Email | Claude (agent unspecified) | Orchestrates Holehe, Sherlock, and GHunt for person-focused investigations. | 2026-01-11 | 2026-01-11 | ⭐ 15 |
-| [Clearfront](https://github.com/scottmartinanderson/clearfront) | Name; Username; Email | Claude Code | Agent that maps a digital footprint across public data sources and reports the collected identifiers. | 2026-07-08 | 2026-08-19 | ⭐ 12 |
+| [OSINT Skill](https://github.com/smixs/osint-skill) | Name | Multiple / configurable agents | Runs phased people research with source grading, correlation, and report generation. | 2026-03-10 | 2026-03-10 | ⭐ 174 |
+| [OSINT AI Agent](https://github.com/sumba101/OSINT-AI-Agent) | Name; Username; Email | Claude (agent unspecified) | Orchestrates Holehe, Sherlock, and GHunt for person-focused investigations. | 2026-01-11 | 2026-01-11 | ⭐ 16 |
+| [Clearfront](https://github.com/scottmartinanderson/clearfront) | Name; Username; Email | Claude Code | Agent that maps a digital footprint across public data sources and reports the collected identifiers. | 2026-07-08 | 2026-08-19 | ⭐ 13 |
 | [Deep Research Ladder](https://github.com/hint-shu/deep-research) | Name; URL | Claude Code | Scales from fact checks to long-form research and OSINT entity reconnaissance. | 2026-04-17 | 2026-04-29 | ⭐ 8 |
 | [Email Finder Batch](https://github.com/yoitsyoung/email-finder-batch) | Email | Claude Code | Coordinates public-source email discovery, pattern generation, and verification agents. | 2026-03-22 | 2026-03-22 | ⭐ 3 |
 
@@ -68,14 +68,14 @@ Tools for discovering and analyzing public accounts and content on social platfo
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | Username; URL | Multiple / configurable agents | Gives agents collection workflows for public content across multiple social and developer platforms. | 2026-02-24 | 2026-11-22 | ⭐ 114,204 |
-| [last30days](https://github.com/mvanhorn/last30days-skill) | Username; URL | Multiple / configurable agents | Researches recent discussion across social platforms, communities, prediction markets, and the web. | 2026-01-23 | 2026-11-23 | ⭐ 73,242 |
-| [MCP Maigret](https://github.com/w0h1v/mcp-maigret) | Username | Any MCP-compatible agent | Exposes Maigret username searches and public account discovery through MCP. | 2024-12-13 | 2026-11-17 | ⭐ 274 |
-| [Reddit Research MCP](https://github.com/dialog-tools/reddit-research-mcp) | Username; URL | Any MCP-compatible agent | Supports structured Reddit discovery, thread collection, and community research. | 2025-08-12 | 2026-10-20 | ⭐ 267 |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | Username; URL | Multiple / configurable agents | Gives agents collection workflows for public content across multiple social and developer platforms. | 2026-02-24 | 2026-11-24 | ⭐ 116,147 |
+| [last30days](https://github.com/mvanhorn/last30days-skill) | Username; URL | Multiple / configurable agents | Researches recent discussion across social platforms, communities, prediction markets, and the web. | 2026-01-23 | 2026-11-28 | ⭐ 78,013 |
+| [MCP Maigret](https://github.com/w0h1v/mcp-maigret) | Username | Any MCP-compatible agent | Exposes Maigret username searches and public account discovery through MCP. | 2024-12-13 | 2026-11-23 | ⭐ 276 |
+| [Reddit Research MCP](https://github.com/dialog-tools/reddit-research-mcp) | Username; URL | Any MCP-compatible agent | Supports structured Reddit discovery, thread collection, and community research. | 2025-08-12 | 2026-10-20 | ⭐ 273 |
+| [socai](https://github.com/socai-io/socai) | Keyword; URL | Claude Code; OpenAI Codex | Uses a signed-in Chrome session to search and inspect posts, profiles, comments, replies, and media across multiple social platforms. | 2026-05-02 | 2026-11-27 | ⭐ 263 |
 | [xint](https://github.com/0xNyk/xint) | Username | Multiple / configurable agents | Searches, monitors, and exports public X data for agent-assisted investigations. | 2026-02-14 | 2026-08-28 | ⭐ 262 |
-| [socai](https://github.com/socai-io/socai) | Keyword; URL | Claude Code; OpenAI Codex | Uses a signed-in Chrome session to search and inspect posts, profiles, comments, replies, and media across multiple social platforms. | 2026-05-02 | 2026-11-22 | ⭐ 261 |
-| [Jev Social](https://github.com/socai-io/jev-social) | Keyword; URL | Jev | Selects Instagram, TikTok, and LinkedIn research operations with Jev, executes them through the socai CLI, and produces reports citing captured sources. | 2026-09-18 | 2026-11-08 | ⭐ 220 |
-| [YouTube Research MCP](https://github.com/coyaSONG/youtube-mcp-server) | Username; Video | Any MCP-compatible agent | Exposes YouTube videos, channels, search results, comments, and transcripts through MCP. | 2025-03-31 | 2026-10-26 | ⭐ 27 |
+| [Jev Social](https://github.com/socai-io/jev-social) | Keyword; URL | Jev | Selects Instagram, TikTok, and LinkedIn research operations with Jev, executes them through the socai CLI, and produces reports citing captured sources. | 2026-09-18 | 2026-11-08 | ⭐ 226 |
+| [YouTube Research MCP](https://github.com/coyaSONG/youtube-mcp-server) | Username; Video | Any MCP-compatible agent | Exposes YouTube videos, channels, search results, comments, and transcripts through MCP. | 2025-03-31 | 2026-10-26 | ⭐ 28 |
 | [Telegram MCP TDLib](https://github.com/tolboy/telegram-mcp-tdlib) | Username | Any MCP-compatible agent | Exposes Telegram searches, chats, messages, and public content to MCP clients through TDLib. | 2026-07-04 | 2026-11-23 | ⭐ 13 |
 | [LinkedIn Recon Skill](https://github.com/Kewanvk/linkedin-recon-skill) | Name; Organization Name | Claude Code; OpenAI Codex | Maps public hiring networks and organizational relationships from LinkedIn evidence. | 2026-05-08 | 2026-05-25 | ⭐ 1 |
 | [OSINT Social](https://github.com/guleguleguru/osint-social) | Username | OpenClaw | Wraps broad username discovery with additional coverage for major Chinese platforms. | 2026-02-28 | 2026-02-28 | ⭐ 1 |
@@ -91,24 +91,24 @@ Tools for domains, IP addresses, networks, ASNs, and related internet infrastruc
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Domain; URL | Claude Code | Adds structured web reconnaissance and vulnerability-hunting methodology. | 2026-05-05 | 2026-11-23 | ⭐ 19,168 |
-| [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | Domain; IP Address; URL | Any MCP-compatible agent | Connects agents to a large collection of security and reconnaissance tools. | 2025-07-10 | 2026-08-03 | ⭐ 13,846 |
-| [Claude Red](https://github.com/SnailSploit/Claude-Red) | Domain; IP Address; URL | Claude Code | Provides red-team and security research playbooks for Claude-based workflows. | 2026-03-04 | 2026-11-17 | ⭐ 11,430 |
-| [Claude Bug Bounty](https://github.com/awarexone/Agentic-Bug-Hunter) | Domain; URL | Claude Code | Organizes authorized bug-bounty reconnaissance, testing, validation, and reporting. | 2026-03-08 | 2026-11-12 | ⭐ 6,044 |
-| [VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) | Domain; IP Address; URL | Multiple / configurable agents | Orchestrates information gathering, vulnerability analysis, exploitation, and reporting. | 2026-04-18 | 2026-10-05 | ⭐ 3,957 |
-| [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Domain; IP Address; URL | Multiple / configurable agents | Runs agent-assisted offensive security with recon, testing, and evidence workflows. | 2026-02-14 | 2026-11-22 | ⭐ 3,697 |
-| [redamon](https://github.com/samugit83/redamon) | Domain; IP Address; URL | Multiple / configurable agents | Coordinates AI-assisted reconnaissance, validation, remediation, and reporting workflows for authorized security testing. | 2025-12-29 | 2026-11-19 | ⭐ 3,478 |
-| [Claude OSINT](https://github.com/elementalsouls/Claude-OSINT) | Domain; URL | Claude Code | Adds structured external reconnaissance methods, dorks, validators, and reporting guidance. | 2026-04-26 | 2026-10-20 | ⭐ 3,127 |
-| [Hack Skills](https://github.com/yaklang/hack-skills) | Domain; IP Address; URL | Any Agent Skills-compatible agent | Covers reconnaissance, web and network security, forensics, reversing, and authorized research. | 2026-04-07 | 2026-09-13 | ⭐ 2,684 |
-| [Pentest AI Agents](https://github.com/0xSteph/pentest-ai-agents) | Domain; IP Address; URL | Claude Code | Supplies specialized subagents for recon analysis, exploit research, detection, and reporting. | 2026-03-28 | 2026-08-16 | ⭐ 2,488 |
-| [Pentest AI](https://github.com/0xSteph/pentest-ai) | Domain; IP Address; URL | Multiple / configurable agents | Exposes security tools, specialist agents, and deterministic probes through CLI and MCP. | 2026-04-04 | 2026-11-16 | ⭐ 1,847 |
-| [Recon Skills](https://github.com/uphiago/recon-skills) | Domain; IP Address; URL | Any Agent Skills-compatible agent | Provides field-oriented recon, dorking, secret discovery, asset mapping, and testing playbooks. | 2026-06-24 | 2026-11-07 | ⭐ 1,398 |
-| [Transilience Community Tools](https://github.com/transilienceai/communitytools) | Domain; IP Address; URL | Claude Code | Covers security reconnaissance, bug bounty, AI threat testing, validation, and reporting. | 2025-11-21 | 2026-07-29 | ⭐ 633 |
+| [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Domain; URL | Claude Code | Adds structured web reconnaissance and vulnerability-hunting methodology. | 2026-05-05 | 2026-11-30 | ⭐ 29,742 |
+| [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | Domain; IP Address; URL | Any MCP-compatible agent | Connects agents to a large collection of security and reconnaissance tools. | 2025-07-10 | 2026-08-03 | ⭐ 14,015 |
+| [Claude Red](https://github.com/SnailSploit/Claude-Red) | Domain; IP Address; URL | Claude Code | Provides red-team and security research playbooks for Claude-based workflows. | 2026-03-04 | 2026-11-17 | ⭐ 11,739 |
+| [Claude Bug Bounty](https://github.com/awarexone/Agentic-Bug-Hunter) | Domain; URL | Claude Code | Organizes authorized bug-bounty reconnaissance, testing, validation, and reporting. | 2026-03-08 | 2026-11-12 | ⭐ 6,116 |
+| [VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) | Domain; IP Address; URL | Multiple / configurable agents | Orchestrates information gathering, vulnerability analysis, exploitation, and reporting. | 2026-04-18 | 2026-10-05 | ⭐ 3,988 |
+| [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Domain; IP Address; URL | Multiple / configurable agents | Runs agent-assisted offensive security with recon, testing, and evidence workflows. | 2026-02-14 | 2026-11-29 | ⭐ 3,823 |
+| [redamon](https://github.com/samugit83/redamon) | Domain; IP Address; URL | Multiple / configurable agents | Coordinates AI-assisted reconnaissance, validation, remediation, and reporting workflows for authorized security testing. | 2025-12-29 | 2026-11-29 | ⭐ 3,549 |
+| [Claude OSINT](https://github.com/elementalsouls/Claude-OSINT) | Domain; URL | Claude Code | Adds structured external reconnaissance methods, dorks, validators, and reporting guidance. | 2026-04-26 | 2026-10-20 | ⭐ 3,202 |
+| [Hack Skills](https://github.com/yaklang/hack-skills) | Domain; IP Address; URL | Any Agent Skills-compatible agent | Covers reconnaissance, web and network security, forensics, reversing, and authorized research. | 2026-04-07 | 2026-09-13 | ⭐ 2,787 |
+| [Pentest AI Agents](https://github.com/0xSteph/pentest-ai-agents) | Domain; IP Address; URL | Claude Code | Supplies specialized subagents for recon analysis, exploit research, detection, and reporting. | 2026-03-28 | 2026-08-16 | ⭐ 2,500 |
+| [Pentest AI](https://github.com/0xSteph/pentest-ai) | Domain; IP Address; URL | Multiple / configurable agents | Exposes security tools, specialist agents, and deterministic probes through CLI and MCP. | 2026-04-04 | 2026-11-16 | ⭐ 1,863 |
+| [Recon Skills](https://github.com/uphiago/recon-skills) | Domain; IP Address; URL | Any Agent Skills-compatible agent | Provides field-oriented recon, dorking, secret discovery, asset mapping, and testing playbooks. | 2026-06-24 | 2026-11-07 | ⭐ 1,409 |
+| [Transilience Community Tools](https://github.com/transilienceai/communitytools) | Domain; IP Address; URL | Claude Code | Covers security reconnaissance, bug bounty, AI threat testing, validation, and reporting. | 2025-11-21 | 2026-07-29 | ⭐ 640 |
 | [TORCH](https://github.com/Encod3d-Sec/TORCH) | Domain; IP Address; URL | Claude Code | Provides Claude Code with reconnaissance and authorized security-testing workflows, a searchable technique library, persistent engagement state, and MCP retrieval. | 2026-07-14 | 2026-09-01 | ⭐ 344 |
-| [ThreatSwarm](https://github.com/mukul975/Threatswarm) | Domain; IP Address; URL | Claude Code | Coordinates scope-aware agents across recon, exploitation, DFIR, and final reporting. | 2026-04-29 | 2026-04-29 | ⭐ 101 |
-| [OSINT AI](https://github.com/dkyazzentwatwa/osint-ai) | Name; Organization Name; Domain | Generic AI agent | Provides guided people, domain, organization, breach, and evidence-analysis workflows. | 2026-02-27 | 2026-03-07 | ⭐ 69 |
-| [MCP dnstwist](https://github.com/w0h1v/mcp-dnstwist) | Domain | Any MCP-compatible agent | Exposes look-alike domain discovery for phishing and impersonation investigations. | 2024-12-19 | 2026-11-04 | ⭐ 51 |
-| [Claude Code Pentest](https://github.com/Orizon-eu/claude-code-pentest) | Domain; IP Address; URL | Claude Code | Automates the authorized pentest lifecycle from initial recon to exploit-chain reports. | 2026-03-11 | 2026-03-11 | ⭐ 33 |
+| [ThreatSwarm](https://github.com/mukul975/Threatswarm) | Domain; IP Address; URL | Claude Code | Coordinates scope-aware agents across recon, exploitation, DFIR, and final reporting. | 2026-04-29 | 2026-04-29 | ⭐ 102 |
+| [OSINT AI](https://github.com/dkyazzentwatwa/osint-ai) | Name; Organization Name; Domain | Generic AI agent | Provides guided people, domain, organization, breach, and evidence-analysis workflows. | 2026-02-27 | 2026-03-07 | ⭐ 73 |
+| [MCP dnstwist](https://github.com/w0h1v/mcp-dnstwist) | Domain | Any MCP-compatible agent | Exposes look-alike domain discovery for phishing and impersonation investigations. | 2024-12-19 | 2026-11-23 | ⭐ 52 |
+| [Claude Code Pentest](https://github.com/Orizon-eu/claude-code-pentest) | Domain; IP Address; URL | Claude Code | Automates the authorized pentest lifecycle from initial recon to exploit-chain reports. | 2026-03-11 | 2026-03-11 | ⭐ 34 |
 | [Shodan MCP by Vorota](https://github.com/Vorota-ai/shodan-mcp) | Domain; IP Address | Any MCP-compatible agent | Adds passive asset discovery, DNS analysis, and vulnerability intelligence from Shodan. | 2026-02-12 | 2026-02-12 | ⭐ 24 |
 | [Outrider Recon](https://github.com/Ap6pack/outrider-recon) | Domain; URL | Claude Code | Runs evidence-backed external reconnaissance with policy controls and optional MCP enrichment. | 2026-04-29 | 2026-09-12 | ⭐ 16 |
 | [Recon](https://github.com/g-baskin/recon) | Organization Name; Domain; URL | Claude Code | Performs competitive intelligence across products, infrastructure, APIs, and communities. | 2026-02-25 | 2026-10-20 | ⭐ 8 |
@@ -126,40 +126,40 @@ Tools that collect, search, analyze, crawl, or preserve public web content.
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [Browser Use](https://github.com/browser-use/browser-use) | URL | Multiple / configurable agents | Lets AI agents navigate websites, interact with pages, and extract information. | 2024-10-31 | 2026-11-22 | ⭐ 121,842 |
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | URL | Any Agent Skills-compatible agent; Any MCP-compatible agent | Provides adaptive web scraping, crawling, browser automation, and structured extraction. | 2024-10-13 | 2026-11-23 | ⭐ 105,231 |
-| [DeerFlow](https://github.com/bytedance/deer-flow) | URL | Multiple / configurable agents | Orchestrates deep research with subagents, memory, optional web search, tools, and sandboxing. | 2025-05-07 | 2026-11-23 | ⭐ 85,672 |
-| [TrendRadar](https://github.com/sansan0/TrendRadar) | URL | Any MCP-compatible agent | Monitors news and RSS sources, tracks trends, stores history, and exposes MCP access. | 2025-04-28 | 2026-11-21 | ⭐ 63,829 |
-| [OpenHuman](https://github.com/tinyhumansai/openhuman) | URL; Document | Multiple / configurable agents | Builds local context and runs deep research across personal data and the web with browser tooling and durable agent workflows. | 2026-02-18 | 2026-11-23 | ⭐ 42,824 |
-| [Vane](https://github.com/ItzCrazyKns/Vane) | URL | Multiple / configurable agents | Provides a self-hosted research interface that answers questions with linked sources. | 2024-04-09 | 2026-09-01 | ⭐ 38,296 |
-| [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | URL | Multiple / configurable agents | Runs multi-agent web research and produces source-grounded reports with citations. | 2023-05-12 | 2026-11-23 | ⭐ 30,878 |
-| [Stagehand](https://github.com/browserbase/stagehand) | URL | Multiple / configurable agents | Provides an SDK for agent-driven browser automation and page extraction. | 2024-03-24 | 2026-11-21 | ⭐ 26,124 |
-| [deep-research](https://github.com/dzhng/deep-research) | URL | Multiple / configurable agents | Runs iterative web searches, evaluates findings, and builds source-grounded research answers. | 2025-02-04 | 2026-04-11 | ⭐ 19,919 |
-| [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | URL; Document | Multiple / configurable agents | Runs local-first deep research across the web and indexed documents with citations and scheduled monitoring. | 2026-02-15 | 2026-11-23 | ⭐ 18,207 |
-| [Apify MCP Server](https://github.com/apify/apify-mcp-server) | URL | Any MCP-compatible agent | Makes Apify Actors and public web data collection available to compatible agents. | 2025-01-02 | 2026-11-23 | ⭐ 17,557 |
-| [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | URL | Any MCP-compatible agent | Gives agents web search, crawling, scraping, extraction, and structured research tools. | 2024-12-06 | 2026-11-23 | ⭐ 7,889 |
-| [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) | URL | Any MCP-compatible agent | Provides semantic web search, content retrieval, and research discovery through Exa. | 2024-11-27 | 2026-11-21 | ⭐ 5,264 |
-| [Deep Research](https://github.com/u14app/deep-research) | URL | Multiple / configurable agents | Runs iterative web research and synthesis with configurable models and MCP access. | 2025-02-22 | 2026-06-18 | ⭐ 4,687 |
-| [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | URL | Any MCP-compatible agent | Connects agents to search, browsing, scraping, and public web datasets. | 2025-04-15 | 2026-11-23 | ⭐ 2,734 |
-| [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) | URL | Any MCP-compatible agent | Exposes search, extraction, crawling, mapping, and research functions from Tavily. | 2025-01-27 | 2026-11-18 | ⭐ 2,497 |
-| [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) | URL | Any MCP-compatible agent | Adds Brave web, news, image, video, and local search to MCP clients. | 2025-06-12 | 2026-11-19 | ⭐ 1,588 |
-| [De-Anthropocentric Research Engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | URL | Multiple / configurable agents | Organizes autonomous research into composable campaigns, strategies, tactics, and procedures. | 2026-02-10 | 2026-10-23 | ⭐ 520 |
-| [NotebookLM Skill](https://github.com/claude-world/notebooklm-skill) | URL | Claude Code | Uses NotebookLM for source-grounded research, synthesis, and content preparation. | 2026-03-13 | 2026-10-21 | ⭐ 503 |
+| [Browser Use](https://github.com/browser-use/browser-use) | URL | Multiple / configurable agents | Lets AI agents navigate websites, interact with pages, and extract information. | 2024-10-31 | 2026-11-30 | ⭐ 122,404 |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | URL | Any Agent Skills-compatible agent; Any MCP-compatible agent | Provides adaptive web scraping, crawling, browser automation, and structured extraction. | 2024-10-13 | 2026-11-29 | ⭐ 107,244 |
+| [DeerFlow](https://github.com/bytedance/deer-flow) | URL | Multiple / configurable agents | Orchestrates deep research with subagents, memory, optional web search, tools, and sandboxing. | 2025-05-07 | 2026-11-30 | ⭐ 86,000 |
+| [TrendRadar](https://github.com/sansan0/TrendRadar) | URL | Any MCP-compatible agent | Monitors news and RSS sources, tracks trends, stores history, and exposes MCP access. | 2025-04-28 | 2026-11-29 | ⭐ 63,976 |
+| [OpenHuman](https://github.com/tinyhumansai/openhuman) | URL; Document | Multiple / configurable agents | Builds local context and runs deep research across personal data and the web with browser tooling and durable agent workflows. | 2026-02-18 | 2026-11-24 | ⭐ 42,961 |
+| [Vane](https://github.com/ItzCrazyKns/Vane) | URL | Multiple / configurable agents | Provides a self-hosted research interface that answers questions with linked sources. | 2024-04-09 | 2026-09-01 | ⭐ 38,364 |
+| [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | URL | Multiple / configurable agents | Runs multi-agent web research and produces source-grounded reports with citations. | 2023-05-12 | 2026-11-28 | ⭐ 31,006 |
+| [Stagehand](https://github.com/browserbase/stagehand) | URL | Multiple / configurable agents | Provides an SDK for agent-driven browser automation and page extraction. | 2024-03-24 | 2026-11-30 | ⭐ 26,196 |
+| [deep-research](https://github.com/dzhng/deep-research) | URL | Multiple / configurable agents | Runs iterative web searches, evaluates findings, and builds source-grounded research answers. | 2025-02-04 | 2026-04-11 | ⭐ 19,950 |
+| [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | URL; Document | Multiple / configurable agents | Runs local-first deep research across the web and indexed documents with citations and scheduled monitoring. | 2026-02-15 | 2026-11-30 | ⭐ 19,616 |
+| [Apify MCP Server](https://github.com/apify/apify-mcp-server) | URL | Any MCP-compatible agent | Makes Apify Actors and public web data collection available to compatible agents. | 2025-01-02 | 2026-11-30 | ⭐ 18,561 |
+| [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | URL | Any MCP-compatible agent | Gives agents web search, crawling, scraping, extraction, and structured research tools. | 2024-12-06 | 2026-11-29 | ⭐ 7,957 |
+| [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) | URL | Any MCP-compatible agent | Provides semantic web search, content retrieval, and research discovery through Exa. | 2024-11-27 | 2026-11-21 | ⭐ 5,284 |
+| [Deep Research](https://github.com/u14app/deep-research) | URL | Multiple / configurable agents | Runs iterative web research and synthesis with configurable models and MCP access. | 2025-02-22 | 2026-06-18 | ⭐ 4,690 |
+| [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | URL | Any MCP-compatible agent | Connects agents to search, browsing, scraping, and public web datasets. | 2025-04-15 | 2026-11-30 | ⭐ 2,741 |
+| [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) | URL | Any MCP-compatible agent | Exposes search, extraction, crawling, mapping, and research functions from Tavily. | 2025-01-27 | 2026-11-18 | ⭐ 2,507 |
+| [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) | URL | Any MCP-compatible agent | Adds Brave web, news, image, video, and local search to MCP clients. | 2025-06-12 | 2026-11-24 | ⭐ 1,603 |
+| [De-Anthropocentric Research Engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | URL | Multiple / configurable agents | Organizes autonomous research into composable campaigns, strategies, tactics, and procedures. | 2026-02-10 | 2026-10-23 | ⭐ 539 |
+| [NotebookLM Skill](https://github.com/claude-world/notebooklm-skill) | URL | Claude Code | Uses NotebookLM for source-grounded research, synthesis, and content preparation. | 2026-03-13 | 2026-10-21 | ⭐ 508 |
 | [Kindly Web Search MCP](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) | URL | Any MCP-compatible agent | Aggregates web search, extraction, crawling, and browser automation for many clients. | 2026-01-02 | 2026-10-10 | ⭐ 406 |
-| [MCP Omnisearch](https://github.com/spences10/mcp-omnisearch) | URL | Any MCP-compatible agent | Combines multiple search, AI search, and content-processing providers behind MCP. | 2025-03-08 | 2026-11-07 | ⭐ 359 |
-| [Google Research MCP](https://github.com/mixelpixx/Nimrod) | URL | Any MCP-compatible agent | Uses Google Search and browser automation for multi-step cited research. | 2024-12-19 | 2026-08-14 | ⭐ 262 |
-| [abx-dl](https://github.com/ArchiveBox/abx-dl) | URL | Agent Skills-compatible coding agents | Downloads web pages, media, screenshots, and extracted text through the ArchiveBox plugin ecosystem using a standalone CLI. | 2024-10-21 | 2026-11-23 | ⭐ 155 |
+| [MCP Omnisearch](https://github.com/spences10/mcp-omnisearch) | URL | Any MCP-compatible agent | Combines multiple search, AI search, and content-processing providers behind MCP. | 2025-03-08 | 2026-11-07 | ⭐ 358 |
+| [Google Research MCP](https://github.com/mixelpixx/Nimrod) | URL | Any MCP-compatible agent | Uses Google Search and browser automation for multi-step cited research. | 2024-12-19 | 2026-08-14 | ⭐ 263 |
+| [abx-dl](https://github.com/ArchiveBox/abx-dl) | URL | Agent Skills-compatible coding agents | Downloads web pages, media, screenshots, and extracted text through the ArchiveBox plugin ecosystem using a standalone CLI. | 2024-10-21 | 2026-11-30 | ⭐ 156 |
 | [Octagon MCP Server](https://github.com/OctagonAI/octagon-mcp-server) | URL | Any MCP-compatible agent | Provides public company, market, investor, private-market, and crypto research data. | 2025-03-12 | 2026-11-15 | ⭐ 149 |
-| [RivalSearch MCP](https://github.com/damionrashford/RivalSearchMCP) | URL | Any MCP-compatible agent | Unifies web, social, news, academic, and entity-search sources behind MCP. | 2025-08-03 | 2026-11-12 | ⭐ 141 |
-| [Deep Research MCP](https://github.com/pminervini/deep-research-mcp) | URL | Multiple / configurable agents | Connects several deep-research agents and model providers through one MCP interface. | 2025-08-07 | 2026-11-17 | ⭐ 117 |
+| [RivalSearch MCP](https://github.com/damionrashford/RivalSearchMCP) | URL | Any MCP-compatible agent | Unifies web, social, news, academic, and entity-search sources behind MCP. | 2025-08-03 | 2026-11-12 | ⭐ 142 |
+| [Deep Research MCP](https://github.com/pminervini/deep-research-mcp) | URL | Multiple / configurable agents | Connects several deep-research agents and model providers through one MCP interface. | 2025-08-07 | 2026-11-17 | ⭐ 118 |
 | [Agent Search](https://github.com/brcrusoe72/agent-search) | URL | Any MCP-compatible agent | Provides privacy-oriented search and browser retrieval for AI agents. | 2026-02-18 | 2026-11-05 | ⭐ 89 |
 | [Deep Web Research MCP](https://github.com/qpd-v/mcp-DEEPwebresearch) | URL | Any MCP-compatible agent | Coordinates recursive web search and page analysis for deeper topic coverage. | 2025-01-13 | 2025-03-05 | ⭐ 88 |
-| [Web Researcher MCP](https://github.com/zoharbabin/web-researcher-mcp) | URL | Any MCP-compatible agent | Searches the web, extracts sources, and produces citation-aware research results. | 2026-05-18 | 2026-11-15 | ⭐ 79 |
+| [Web Researcher MCP](https://github.com/zoharbabin/web-researcher-mcp) | URL | Any MCP-compatible agent | Searches the web, extracts sources, and produces citation-aware research results. | 2026-05-18 | 2026-11-30 | ⭐ 79 |
 | [OpenRouter Deep Research MCP](https://github.com/wheattoast11/openrouter-deep-research-mcp) | URL | Any MCP-compatible agent | Orchestrates parallel research agents and consensus-backed synthesis through OpenRouter. | 2025-03-28 | 2026-03-04 | ⭐ 56 |
 | [GiaSip Skills](https://github.com/GiaSip/giasip-skills) | URL | Claude Code; OpenAI Codex | Provides quick recon, fact-checking, research orchestration, and multi-model dispatch. | 2026-05-30 | 2026-09-17 | ⭐ 13 |
 | [Web Multi Search](https://github.com/soxoj/web-multi-search-skill) | URL | OpenClaw | Searches several web engines in parallel and exports deduplicated results. | 2026-02-08 | 2026-02-08 | ⭐ 8 |
 | [Digital Research Skills](https://github.com/smarks26/digital-research-skills) | URL | Multiple / configurable agents | Plans evidence-driven research waves for OSINT, due diligence, trends, and long-form analysis. | 2026-05-29 | 2026-05-16 | ⭐ 6 |
-| [Internet Archive MCP](https://github.com/cyanheads/internet-archive-mcp-server) | URL | Any MCP-compatible agent | Provides agent access to Internet Archive search, metadata, files, and preserved resources. | 2026-06-05 | 2026-11-22 | ⭐ 4 |
+| [Internet Archive MCP](https://github.com/cyanheads/internet-archive-mcp-server) | URL | Any MCP-compatible agent | Provides agent access to Internet Archive search, metadata, files, and preserved resources. | 2026-06-05 | 2026-11-30 | ⭐ 4 |
 | [Agent Toolkit](https://github.com/000001000000/agent-toolkit) | URL | Any Agent Skills-compatible agent | Includes an OSINT dorking workflow with search tooling and evaluation assets. | 2026-04-11 | 2026-06-08 | ⭐ 1 |
 
 <p align="right"><a href="#contents">Back to contents ↑</a></p>
@@ -172,8 +172,8 @@ Tools for discovering, collecting, and analyzing onion services and dark-web con
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [OnionClaw](https://github.com/JacobJandon/OnionClaw) | Onion Service | OpenClaw | Adds Tor search, hidden-service retrieval, crawling, and export workflows to OpenClaw. | 2026-03-14 | 2026-10-29 | ⭐ 106 |
-| [Sicry](https://github.com/JacobJandon/Sicry) | Onion Service | Any MCP-compatible agent; Generic AI agent | Checks Tor health, rotates identity, searches onion engines, fetches known services, and exposes optional agent-assisted analysis. | 2026-03-14 | 2026-10-29 | ⭐ 21 |
+| [OnionClaw](https://github.com/JacobJandon/OnionClaw) | Onion Service | OpenClaw | Adds Tor search, hidden-service retrieval, crawling, and export workflows to OpenClaw. | 2026-03-14 | 2026-10-29 | ⭐ 121 |
+| [Sicry](https://github.com/JacobJandon/Sicry) | Onion Service | Any MCP-compatible agent; Generic AI agent | Checks Tor health, rotates identity, searches onion engines, fetches known services, and exposes optional agent-assisted analysis. | 2026-03-14 | 2026-10-29 | ⭐ 22 |
 
 <p align="right"><a href="#contents">Back to contents ↑</a></p>
 
@@ -185,15 +185,15 @@ Tools for threat data, indicators, file hashes, vulnerabilities, and malware ana
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [CVE MCP Server](https://github.com/mukul975/cve-mcp-server) | CVE ID | Any MCP-compatible agent | Correlates CVE, EPSS, KEV, Shodan, VirusTotal, and related security intelligence. | 2026-04-14 | 2026-06-22 | ⭐ 1,787 |
-| [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) | URL; File | Claude Code | Scans remote and local Model Context Protocol servers for unsafe tools, prompts, resources, and instructions. | 2025-09-24 | 2026-11-19 | ⭐ 1,127 |
-| [CTI Expert](https://github.com/7onez/cti-expert) | Domain; IP Address; URL; File Hash | Claude Code; OpenAI Codex | Guides structured cyber threat intelligence and OSINT collection with confidence scoring. | 2026-04-06 | 2026-11-22 | ⭐ 627 |
-| [Reversecore MCP](https://github.com/sjkim1127/Reversecore_MCP) | File; File Hash | Any MCP-compatible agent | Connects agents to reverse engineering, malware, forensics, and vulnerability research tools. | 2025-11-10 | 2026-11-20 | ⭐ 225 |
-| [Shodan MCP](https://github.com/w0h1v/mcp-shodan) | Domain; IP Address | Any MCP-compatible agent | Provides device search, IP reconnaissance, DNS, CPE, and CVE intelligence. | 2024-12-12 | 2026-11-17 | ⭐ 192 |
-| [VirusTotal MCP](https://github.com/w0h1v/mcp-virustotal) | Domain; IP Address; URL; File; File Hash | Any MCP-compatible agent | Queries files, URLs, domains, IPs, and related security-analysis records. | 2024-12-13 | 2026-11-17 | ⭐ 156 |
+| [CVE MCP Server](https://github.com/mukul975/cve-mcp-server) | CVE ID | Any MCP-compatible agent | Correlates CVE, EPSS, KEV, Shodan, VirusTotal, and related security intelligence. | 2026-04-14 | 2026-06-22 | ⭐ 1,799 |
+| [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) | URL; File | Claude Code | Scans remote and local Model Context Protocol servers for unsafe tools, prompts, resources, and instructions. | 2025-09-24 | 2026-11-25 | ⭐ 1,131 |
+| [CTI Expert](https://github.com/7onez/cti-expert) | Domain; IP Address; URL; File Hash | Claude Code; OpenAI Codex | Guides structured cyber threat intelligence and OSINT collection with confidence scoring. | 2026-04-06 | 2026-11-24 | ⭐ 630 |
+| [Reversecore MCP](https://github.com/sjkim1127/Reversecore_MCP) | File; File Hash | Any MCP-compatible agent | Connects agents to reverse engineering, malware, forensics, and vulnerability research tools. | 2025-11-10 | 2026-11-20 | ⭐ 226 |
+| [Shodan MCP](https://github.com/w0h1v/mcp-shodan) | Domain; IP Address | Any MCP-compatible agent | Provides device search, IP reconnaissance, DNS, CPE, and CVE intelligence. | 2024-12-12 | 2026-11-23 | ⭐ 193 |
+| [VirusTotal MCP](https://github.com/w0h1v/mcp-virustotal) | Domain; IP Address; URL; File; File Hash | Any MCP-compatible agent | Queries files, URLs, domains, IPs, and related security-analysis records. | 2024-12-13 | 2026-11-23 | ⭐ 157 |
 | [ZettelForge](https://github.com/ThreatRecall/zettelforge) | Domain; IP Address; URL; File Hash | Multiple / configurable agents | Extracts IOCs and threat entities into a local STIX knowledge graph with agent access. | 2026-04-06 | 2026-11-13 | ⭐ 68 |
-| [Malware Sandbox MCP](https://github.com/mukul975/Malware-Sandbox-mcp) | File; File Hash | Any MCP-compatible agent | Normalizes malware sandbox verdicts, IOCs, artifacts, and ATT&CK mappings. | 2026-06-11 | 2026-06-11 | ⭐ 37 |
-| [MISP MCP](https://github.com/MISP/misp-mcp) | Domain; IP Address; URL; File Hash | Any MCP-compatible agent | Provides read-only access to MISP threat intelligence events and attributes. | 2026-04-01 | 2026-04-05 | ⭐ 16 |
+| [Malware Sandbox MCP](https://github.com/mukul975/Malware-Sandbox-mcp) | File; File Hash | Any MCP-compatible agent | Normalizes malware sandbox verdicts, IOCs, artifacts, and ATT&CK mappings. | 2026-06-11 | 2026-06-11 | ⭐ 38 |
+| [MISP MCP](https://github.com/MISP/misp-mcp) | Domain; IP Address; URL; File Hash | Any MCP-compatible agent | Provides read-only access to MISP threat intelligence events and attributes. | 2026-04-01 | 2026-04-05 | ⭐ 17 |
 | [OSINT MCP Gateway](https://github.com/bonetrees/osint-mcp-gateway) | Domain; IP Address; URL | Any MCP-compatible agent | Routes agent queries across VirusTotal, Shodan, DNS, WHOIS, RIPEstat, and OTX. | 2025-11-23 | 2026-06-10 | ⭐ 1 |
 
 <p align="right"><a href="#contents">Back to contents ↑</a></p>
@@ -206,40 +206,39 @@ Tools for documents, files, datasets, public records, extraction, and structured
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Document; Dataset | Multiple / configurable agents | Provides reusable scientific research workflows and access patterns for public databases. | 2025-10-19 | 2026-11-23 | ⭐ 58,204 |
-| [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | Document | Multiple / configurable agents | Gives agents programmatic, source-grounded access to NotebookLM research workflows. | 2026-01-07 | 2026-11-19 | ⭐ 20,350 |
-| [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Document | Multiple / configurable agents | Orchestrates long-running research, cross-model review, experiments, and evidence capture. | 2026-03-10 | 2026-11-19 | ⭐ 19,652 |
-| [NotebookLM CLI and MCP](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | Document | Multiple / configurable agents | Connects AI agents to NotebookLM for cited source ingestion, querying, and synthesis. | 2025-12-23 | 2026-11-22 | ⭐ 6,561 |
-| [Agentset](https://github.com/agentset-ai/agentset) | Document | Any MCP-compatible agent | Provides document ingestion, agentic search, ranking, citations, RAG, and MCP access. | 2025-03-10 | 2026-10-28 | ⭐ 2,130 |
-| [PDF Reader MCP](https://github.com/SylphxAI/anymd) | Document | Any MCP-compatible agent | Analyzes PDFs through MCP while retaining page references, visual crops, and OCR provenance. | 2025-04-04 | 2026-11-23 | ⭐ 1,078 |
-| [Docling MCP](https://github.com/docling-project/docling-mcp) | Document | Any MCP-compatible agent | Exposes document conversion and structured extraction from files and URLs through MCP. | 2025-03-14 | 2026-11-23 | ⭐ 802 |
-| [Claude Skills for Journalism](https://github.com/jamditis/claude-skills-journalism) | URL; Document | Claude Code | Covers source verification, public records, FOIA work, scraping, and newsroom research. | 2025-12-25 | 2026-11-12 | ⭐ 459 |
-| [Simple PubMed MCP](https://github.com/andybrandt/mcp-simple-pubmed) | Document | Any MCP-compatible agent | Searches PubMed and retrieves biomedical article metadata and abstracts. | 2024-12-11 | 2026-11-12 | ⭐ 171 |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Document; Dataset | Multiple / configurable agents | Provides reusable scientific research workflows and access patterns for public databases. | 2025-10-19 | 2026-11-30 | ⭐ 59,060 |
+| [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | Document | Multiple / configurable agents | Gives agents programmatic, source-grounded access to NotebookLM research workflows. | 2026-01-07 | 2026-11-26 | ⭐ 20,442 |
+| [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Document | Multiple / configurable agents | Orchestrates long-running research, cross-model review, experiments, and evidence capture. | 2026-03-10 | 2026-11-29 | ⭐ 20,177 |
+| [NotebookLM CLI and MCP](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | Document | Multiple / configurable agents | Connects AI agents to NotebookLM for cited source ingestion, querying, and synthesis. | 2025-12-23 | 2026-11-28 | ⭐ 6,638 |
+| [Agentset](https://github.com/agentset-ai/agentset) | Document | Any MCP-compatible agent | Provides document ingestion, agentic search, ranking, citations, RAG, and MCP access. | 2025-03-10 | 2026-10-28 | ⭐ 2,136 |
+| [PDF Reader MCP](https://github.com/SylphxAI/anymd) | Document | Any MCP-compatible agent | Analyzes PDFs through MCP while retaining page references, visual crops, and OCR provenance. | 2025-04-04 | 2026-11-30 | ⭐ 1,084 |
+| [Docling MCP](https://github.com/docling-project/docling-mcp) | Document | Any MCP-compatible agent | Exposes document conversion and structured extraction from files and URLs through MCP. | 2025-03-14 | 2026-11-23 | ⭐ 807 |
+| [Claude Skills for Journalism](https://github.com/jamditis/claude-skills-journalism) | URL; Document | Claude Code | Covers source verification, public records, FOIA work, scraping, and newsroom research. | 2025-12-25 | 2026-11-25 | ⭐ 468 |
+| [Simple PubMed MCP](https://github.com/andybrandt/mcp-simple-pubmed) | Document | Any MCP-compatible agent | Searches PubMed and retrieves biomedical article metadata and abstracts. | 2024-12-11 | 2026-11-12 | ⭐ 172 |
 | [mcp.science](https://github.com/pathintegral-institute/mcp.science) | Document; Dataset | Any MCP-compatible agent | Connects agents to scientific literature search and research data services. | 2025-03-27 | 2025-09-02 | ⭐ 159 |
 | [Data Commons Agent Toolkit](https://github.com/datacommonsorg/agent-toolkit) | Dataset | Any MCP-compatible agent | Connects agents and MCP clients to the public Data Commons knowledge graph. | 2025-06-26 | 2026-11-21 | ⭐ 149 |
 | [Academia MCP](https://github.com/IlyaGusev/academia_mcp) | Document | Any MCP-compatible agent | Searches academic sources and retrieves papers for agent-assisted literature research. | 2025-01-24 | 2026-10-30 | ⭐ 94 |
-| [ZotPilot](https://github.com/xunhe730/ZotPilot) | Document | Any MCP-compatible agent | Connects Zotero collections to source-grounded research and agent workflows. | 2026-03-16 | 2026-06-16 | ⭐ 74 |
-| [OpenAlex Research MCP](https://github.com/oksure/openalex-research-mcp) | Document | Any MCP-compatible agent | Queries OpenAlex works, authors, institutions, concepts, and citation relationships. | 2025-10-05 | 2026-11-12 | ⭐ 61 |
+| [ZotPilot](https://github.com/xunhe730/ZotPilot) | Document | Any MCP-compatible agent | Connects Zotero collections to source-grounded research and agent workflows. | 2026-03-16 | 2026-06-16 | ⭐ 75 |
+| [OpenAlex Research MCP](https://github.com/oksure/openalex-research-mcp) | Document | Any MCP-compatible agent | Queries OpenAlex works, authors, institutions, concepts, and citation relationships. | 2025-10-05 | 2026-11-12 | ⭐ 63 |
 | [Semantic Scholar Skills](https://github.com/zongmin-yu/semantic-scholar-skills) | Document | Claude Code | Supports literature discovery, citation expansion, and structured Semantic Scholar research. | 2026-03-10 | 2026-03-16 | ⭐ 22 |
-| [Hermes OSINT Skill](https://github.com/mtjikuzu/hermes-osint-skill) | Name; Organization Name | Hermes Agent | Structures company due diligence, background checks, vendor risk, and privacy review. | 2026-05-22 | 2026-05-22 | ⭐ 13 |
-| [Newsroom Extension](https://github.com/ehurrn/newsroom-extension) | Organization Name; Document | Multiple / configurable agents | Supports investigative journalism, FOIA work, corporate research, verification, and editorial review. | 2026-04-06 | 2026-06-22 | ⭐ 10 |
-| [Company Recon Skill](https://github.com/zoharbabin/company-recon-skill) | Organization Name; URL | Claude Code | Identifies websites using a company's technology and classifies the resulting evidence. | 2026-03-04 | 2026-03-04 | ⭐ 5 |
+| [Hermes OSINT Skill](https://github.com/mtjikuzu/hermes-osint-skill) | Name; Organization Name | Hermes Agent | Structures company due diligence, background checks, vendor risk, and privacy review. | 2026-05-22 | 2026-05-22 | ⭐ 14 |
+| [Newsroom Extension](https://github.com/ehurrn/newsroom-extension) | Organization Name; Document | Multiple / configurable agents | Supports investigative journalism, FOIA work, corporate research, verification, and editorial review. | 2026-04-06 | 2026-06-22 | ⭐ 11 |
+| [Company Recon Skill](https://github.com/zoharbabin/company-recon-skill) | Organization Name; URL | Claude Code | Identifies websites using a company's technology and classifies the resulting evidence. | 2026-03-04 | 2026-03-04 | ⭐ 6 |
 | [Infringement Information Collector](https://github.com/11murmur/infringement-information-collector) | Organization Name; URL | Claude Code | Collects public leads about counterfeits, private servers, and piracy into auditable reports. | 2026-05-31 | 2026-06-01 | ⭐ 2 |
 | [OpenProbe](https://github.com/hxd0818/openprobe) | Name; Organization Name | OpenClaw | Investigates companies, competitors, supply chains, capital links, and key people. | 2026-04-12 | 2026-05-08 | ⭐ 2 |
-| [Scout](https://github.com/indigokarasu/scout) | Name; Organization Name | Any Agent Skills-compatible agent | Structures lawful people and company research with provenance, source tiers, and refresh workflows. | 2026-03-10 | 2026-10-21 | ⭐ 1 |
+| [Scout](https://github.com/indigokarasu/scout) | Name; Organization Name | Any Agent Skills-compatible agent | Structures lawful people and company research with provenance, source tiers, and refresh workflows. | 2026-03-10 | 2026-11-30 | ⭐ 1 |
 
 <p align="right"><a href="#contents">Back to contents ↑</a></p>
 
 <a id="geolocation"></a>
 
-## 📍 Geolocation <sup>6 projects</sup>
+## 📍 Geolocation <sup>5 projects</sup>
 
 Tools for locations, coordinates, maps, wireless identifiers, aircraft, and satellite data.
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [Velocity](https://github.com/AndrewCTF/velocity) | Location; Aircraft ID; Event Data | Any MCP-compatible agent | Self-hosted situation console that fuses public aircraft, maritime, satellite, hazard, and conflict feeds with provenance, replay, and evidence capture. | 2026-06-12 | 2026-11-22 | ⭐ 159 |
-| [Bellingcat OSINT Toolkit Skills](https://github.com/CasualSecurityInc/Bellingcat-OSINT-Toolkit) | - | Any Agent Skills-compatible agent | Packages hundreds of investigation resources by geolocation, media, identity, transport, and conflict use case. | 2026-07-12 | 2026-07-12 | ⭐ 10 |
+| [Bellingcat OSINT Toolkit Skills](https://github.com/CasualSecurityInc/Bellingcat-OSINT-Toolkit) | - | Any Agent Skills-compatible agent | Packages hundreds of investigation resources by geolocation, media, identity, transport, and conflict use case. | 2026-07-12 | 2026-07-12 | ⭐ 12 |
 | [Geo Trajectory Analysis](https://github.com/eyal-weiss/geo-trajectory-analysis) | Location; Video | Claude (agent unspecified) | Applies a documented video-geolocation method to estimate missile launch origins. | 2026-03-23 | 2026-03-23 | ⭐ 3 |
 | [Geolocation Skill](https://github.com/zuocharles/geolocation-skill) | Location; Image | Any Agent Skills-compatible agent | Guides photo geolocation with visual clues, map queries, and source references. | 2026-03-30 | 2026-03-31 | ⭐ 2 |
 | [Aircraft Research Skill](https://github.com/WPTK/aircraft-research-claude-skill) | Aircraft ID | Claude Code | Agent skill that traces an airframe registration through public records to its owning entities. | 2026-06-08 | 2026-06-17 | ⭐ 2 |
@@ -255,20 +254,20 @@ Cross-cutting investigation, case-management, correlation, and research workspac
 
 | Project | Target Input | AI Agent | Description | Created | Last Update | Stars |
 |:---|:---|:---|:---|:---:|:---:|---:|
-| [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | - | Multiple / configurable agents | Packages extensive offensive, defensive, CTI, forensics, and reconnaissance procedures. | 2026-02-25 | 2026-08-31 | ⭐ 36,624 |
-| [Claude Skills](https://github.com/alirezarezvani/claude-skills) | - | Multiple / configurable agents | Includes research, security, market analysis, compliance, and evidence-oriented agent skills. | 2025-10-19 | 2026-11-23 | ⭐ 30,332 |
-| [CTF Skills](https://github.com/ljagiello/ctf-skills) | - | Any Agent Skills-compatible agent | Supplies agent workflows for CTF categories including OSINT, forensics, and web investigation. | 2026-02-01 | 2026-11-15 | ⭐ 3,768 |
-| [OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) | - | Multiple / configurable agents | Combines OSINT tools in an interactive agent, command-line interface, and MCP server. | 2026-05-06 | 2026-11-15 | ⭐ 1,964 |
-| [Hackingtool Plugin](https://github.com/AKCodez/hackingtool-plugin) | - | Claude Code | Makes a large catalogue of pentest and OSINT tools discoverable and runnable by Claude. | 2026-04-23 | 2026-10-01 | ⭐ 1,184 |
-| [World Intel MCP](https://github.com/marc-shade/world-intel-mcp) | Keyword; Location; Event Data | Any MCP-compatible agent | Provides an MCP server, CLI, and dashboard for cited multi-source global intelligence, geofenced monitoring, alerts, and situation briefs. | 2025-11-29 | 2026-10-18 | ⭐ 1,086 |
-| [Huntkit](https://github.com/assafkip/investigators-copilot) | Name; Organization Name; Event Data | Claude Code | Organizes cases, targets, findings, timelines, evidence hashes, and chain-of-custody records. | 2026-04-15 | 2026-11-02 | ⭐ 76 |
-| [OSINT Skills](https://github.com/UseOSINT/Skills) | - | Cursor; Claude Code; compatible coding agents | Provides 28 source-grounded skills for agent-led OSINT workflows, evidence grading, and investigative reporting. | 2026-08-02 | 2026-08-03 | ⭐ 66 |
-| [OSINT Agent Skills](https://github.com/frangelbarrera/osint-agent-skills) | - | Multiple / configurable agents | Combines OSINT playbooks, agent instructions, report templates, and MCP tool definitions. | 2026-06-27 | 2026-10-02 | ⭐ 54 |
+| [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | - | Multiple / configurable agents | Packages extensive offensive, defensive, CTI, forensics, and reconnaissance procedures. | 2026-02-25 | 2026-08-31 | ⭐ 36,972 |
+| [Claude Skills](https://github.com/alirezarezvani/claude-skills) | - | Multiple / configurable agents | Includes research, security, market analysis, compliance, and evidence-oriented agent skills. | 2025-10-19 | 2026-11-30 | ⭐ 30,694 |
+| [CTF Skills](https://github.com/ljagiello/ctf-skills) | - | Any Agent Skills-compatible agent | Supplies agent workflows for CTF categories including OSINT, forensics, and web investigation. | 2026-02-01 | 2026-11-30 | ⭐ 3,821 |
+| [OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) | - | Multiple / configurable agents | Combines OSINT tools in an interactive agent, command-line interface, and MCP server. | 2026-05-06 | 2026-11-27 | ⭐ 1,980 |
+| [Hackingtool Plugin](https://github.com/AKCodez/hackingtool-plugin) | - | Claude Code | Makes a large catalogue of pentest and OSINT tools discoverable and runnable by Claude. | 2026-04-23 | 2026-10-01 | ⭐ 1,190 |
+| [World Intel MCP](https://github.com/marc-shade/world-intel-mcp) | Keyword; Location; Event Data | Any MCP-compatible agent | Provides an MCP server, CLI, and dashboard for cited multi-source global intelligence, geofenced monitoring, alerts, and situation briefs. | 2025-11-29 | 2026-10-18 | ⭐ 1,092 |
+| [Huntkit](https://github.com/assafkip/investigators-copilot) | Name; Organization Name; Event Data | Claude Code | Organizes cases, targets, findings, timelines, evidence hashes, and chain-of-custody records. | 2026-04-15 | 2026-11-02 | ⭐ 77 |
+| [OSINT Skills](https://github.com/UseOSINT/Skills) | - | Cursor; Claude Code; compatible coding agents | Provides 28 source-grounded skills for agent-led OSINT workflows, evidence grading, and investigative reporting. | 2026-08-02 | 2026-08-03 | ⭐ 72 |
+| [OSINT Agent Skills](https://github.com/frangelbarrera/osint-agent-skills) | - | Multiple / configurable agents | Combines OSINT playbooks, agent instructions, report templates, and MCP tool definitions. | 2026-06-27 | 2026-10-02 | ⭐ 59 |
 | [deep-recon](https://github.com/kvarnelis/deep-recon) | - | Claude Code | Coordinates multi-agent research and stores reconnaissance findings in Obsidian. | 2026-02-18 | 2026-02-21 | ⭐ 44 |
 | [Claude OSINT Deploy](https://github.com/soxoj/claude-osint-deploy) | - | Claude Code | Installs, runs, and verifies OSINT tools from public repositories inside an agent session. | 2026-08-25 | 2026-08-28 | ⭐ 29 |
 | [Claudii Exploratores](https://github.com/SOsintOps/claudii-exploratores) | - | Claude Code | Exposes a classified OSINT tool index, query builders, and identifier validators as a skill and MCP server. | 2026-07-10 | 2026-11-22 | ⭐ 26 |
 | [FileGrail](https://github.com/osintshifu/filegrail) | File | Any MCP-compatible agent | Examines file provenance, metadata, operating-system and application traces, investigative identifiers, and evidence relationships locally, with a read-only MCP interface. | 2026-08-31 | 2026-10-04 | ⭐ 8 |
-| [OSINT Investigation](https://github.com/reichaves/osint-investigation) | Name; Username; Location; Image | Claude Code | Guides geolocation, source verification, entity profiling, and social-media investigation. | 2026-05-02 | 2026-05-03 | ⭐ 7 |
+| [OSINT Investigation](https://github.com/reichaves/osint-investigation) | Name; Username; Location; Image | Claude Code | Guides geolocation, source verification, entity profiling, and social-media investigation. | 2026-05-02 | 2026-05-03 | ⭐ 6 |
 | [OSINT Investigator](https://github.com/TNeagle/osint-investigator) | Name; Organization Name; Location; Coordinates | Claude Code | Coordinates multi-domain investigations, public-record research, geolocation, and intelligence reports. | 2026-03-18 | 2026-03-20 | ⭐ 3 |
 | [Claude OSINT Plugin](https://github.com/lawriec/claude-osint-plugin) | URL; Image | Claude Code | Adds an intelligence-cycle methodology and configured search, media, archive, and analysis MCP servers. | 2026-04-09 | 2026-05-10 | ⭐ 3 |
 | [OSINT Researcher](https://github.com/MrBridgeHQ/osint-researcher-claude) | - | Claude Code | Provides scoped OSINT, CTI, due diligence, and evidence-reporting procedures. | 2026-07-01 | 2026-07-06 | ⭐ 3 |

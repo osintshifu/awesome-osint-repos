@@ -4,9 +4,9 @@
   <h1>Awesome OSINT Repositories Timeline</h1>
   <p>A visual chronology of tools added to the catalogue, newest first.</p>
   <p>
-    <img alt="Dated additions: 203" src="https://img.shields.io/badge/dated_additions-203-0969da?style=flat-square">
-    <img alt="Catalogue projects: 489" src="https://img.shields.io/badge/catalogue_projects-489-8250df?style=flat-square">
-    <img alt="Last update: 2026-11-23" src="https://img.shields.io/badge/last_update-2026--11--23-1f883d?style=flat-square">
+    <img alt="Dated additions: 201" src="https://img.shields.io/badge/dated_additions-201-0969da?style=flat-square">
+    <img alt="Catalogue projects: 487" src="https://img.shields.io/badge/catalogue_projects-487-8250df?style=flat-square">
+    <img alt="Last update: 2026-11-30" src="https://img.shields.io/badge/last_update-2026--11--30-1f883d?style=flat-square">
   </p>
   <p><strong><a href="TIMELINE.md">Catalogue Timeline</a></strong> · <a href="README.md">Awesome OSINT Repositories</a> · <a href="INPUTS.md">Tools by Target Input</a> · <a href="EMERGING.md">Emerging Projects</a> · <a href="AGENTIC.md">Agentic AI OSINT</a> · <a href="osint-repositories.csv">Repository Database CSV</a></p>
 </div>
@@ -42,7 +42,7 @@
         Combines username, email, and phone lookups and exports reports and evidence graphs.<br>
         <sub>Target Input: Username; Email; Phone Number · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;308</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;321</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"><strong>2026-10-04</strong><br><sub>6 projects</sub></td>
@@ -62,7 +62,7 @@
         Selects Instagram, TikTok, and LinkedIn research operations with Jev, executes them through the socai CLI, and produces reports citing captured sources.<br>
         <sub>Target Input: Keyword; URL · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;220</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;226</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -102,7 +102,7 @@
         Uses a signed-in Chrome session to search and inspect posts, profiles, comments, replies, and media across multiple social platforms.<br>
         <sub>Target Input: Keyword; URL · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;261</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;263</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"><strong>2026-09-08</strong><br><sub>6 projects</sub></td>
@@ -112,7 +112,7 @@
         Downloads web pages, media, screenshots, and extracted text through the ArchiveBox plugin ecosystem using a standalone CLI.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;155</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;156</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -142,7 +142,7 @@
         Extracts historical email addresses and phone numbers from Wayback Machine snapshots, with first and last sightings.<br>
         <sub>Target Input: Domain; URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;65</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;66</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -152,7 +152,7 @@
         Enriches threat indicators and imports or exports intelligence through standalone Python modules and a REST API.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;384</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;383</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -162,7 +162,7 @@
         Queries Subdomain Center and Exploit Observer for subdomain discovery, lookalike domains, and vulnerability intelligence.<br>
         <sub>Target Input: Domain; Organization Name; CVE ID · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;666</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;665</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"><strong>2026-08-30</strong><br><sub>30 projects</sub></td>
@@ -212,7 +212,7 @@
         Agent that maps a digital footprint across public data sources and reports the collected identifiers.<br>
         <sub>Target Input: Name; Username; Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;12</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;13</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -222,7 +222,7 @@
         Identifies origin IP exposure of sites served behind Cloudflare and similar reverse proxies.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,294</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,299</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -232,7 +232,7 @@
         Runs observable analysers and active response actions behind a single API.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,651</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,653</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -242,7 +242,7 @@
         Decodes Mode S transponder messages from RTL-SDR receivers into live aircraft data.<br>
         <sub>Target Input: Aircraft ID · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,977</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,981</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -252,7 +252,7 @@
         Extracts Ethereum blocks, transactions, token transfers, and logs into queryable datasets.<br>
         <sub>Target Input: Crypto Address · Category: Cryptocurrency</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,132</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,129</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -262,7 +262,7 @@
         Overlays live public satellite and spatial intelligence feeds on an interactive browser globe.<br>
         <sub>Target Input: Coordinates; Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;66,464</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;67,585</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -272,7 +272,7 @@
         Checks whether a phone number is registered on Snapchat, Instagram, and other consumer platforms.<br>
         <sub>Target Input: Phone Number · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,178</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,186</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -282,7 +282,7 @@
         Processes and indexes digital evidence, extracting files, documents, and derived artefacts for analysis.<br>
         <sub>Target Input: File; Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,107</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,118</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -292,7 +292,7 @@
         Crawls and spiders sites to collect endpoints, parameters, and linked assets.<br>
         <sub>Target Input: Domain; URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;17,889</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;17,915</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -302,7 +302,7 @@
         Scans live sites, browser runtime, and local configuration for exposed API keys and misconfigured backend services.<br>
         <sub>Target Input: Domain; URL; File · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;278</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;280</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -312,7 +312,7 @@
         Performs first-response triage against VirusTotal, Hybrid Analysis, URLhaus, and similar services.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,147</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,154</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -322,7 +322,7 @@
         Resolves large DNS name lists at high throughput for bulk lookups and subdomain enumeration.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,669</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,672</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -332,7 +332,7 @@
         Scans remote and local Model Context Protocol servers for unsafe tools, prompts, resources, and instructions.<br>
         <sub>Target Input: URL; File · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,127</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,131</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -342,7 +342,7 @@
         Scrapes result URLs from multiple onion search engines for a supplied query.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,847</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,855</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -362,7 +362,7 @@
         Performs speaker diarisation, voice activity detection, and speaker change detection on recordings.<br>
         <sub>Target Input: Audio · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10,836</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10,857</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -382,7 +382,7 @@
         Decodes and forwards ADS-B and Mode S feeds, aggregating aircraft positions from multiple receivers.<br>
         <sub>Target Input: Aircraft ID · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;707</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;713</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -392,7 +392,7 @@
         Runs configurable reconnaissance pipelines against web targets and stores results for comparison.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,959</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;8,965</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -412,7 +412,7 @@
         Queries platform registration endpoints to confirm username and email usage without false positives.<br>
         <sub>Target Input: Username; Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,877</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,875</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -422,7 +422,7 @@
         Extracts obfuscated contact details and account metadata from public Instagram profiles.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,468</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,490</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -432,7 +432,7 @@
         Runs offline speech recognition across many languages on desktop, server, and mobile targets.<br>
         <sub>Target Input: Audio · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;15,282</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;15,300</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -442,7 +442,7 @@
         Searches breach databases, paste sites, and public leak sources for an email address.<br>
         <sub>Target Input: Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,707</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,709</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -452,7 +452,7 @@
         Finds Instagram profiles matching a supplied name, email address, or phone number.<br>
         <sub>Target Input: Name; Email; Phone Number · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,186</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,198</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -462,10 +462,10 @@
         Stores, links, and enriches observables, indicators, and threat actor knowledge in one repository.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,045</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,052</strong></td>
     </tr>
     <tr>
-      <td align="right" valign="middle"><strong>2026-08-25</strong><br><sub>14 projects</sub></td>
+      <td align="right" valign="middle"><strong>2026-08-25</strong><br><sub>13 projects</sub></td>
       <td align="center" valign="middle">│<br><img src=".github/assets/new-dot.svg" width="7" height="7" alt=""><br>│</td>
       <td valign="middle">
         <strong><a href="https://github.com/ArunHax/AH-OSINT">AH-OSINT</a></strong><br>
@@ -492,7 +492,7 @@
         Orchestrates deep research with subagents, memory, optional web search, tools, and sandboxing.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;85,672</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;86,000</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -502,7 +502,7 @@
         Builds local context and runs deep research across personal data and the web with browser tooling and durable agent workflows.<br>
         <sub>Target Input: URL; Document · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;42,824</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;42,961</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -512,7 +512,7 @@
         Runs local-first deep research across the web and indexed documents with citations and scheduled monitoring.<br>
         <sub>Target Input: URL; Document · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;18,207</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;19,616</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -532,7 +532,7 @@
         Discovers organizational domains, CIDRs, and related infrastructure through passive-first certificate, registry, and public-data plugins with confidence scoring.<br>
         <sub>Target Input: Organization Name; Domain; ASN; CIDR · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;97</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;98</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -542,7 +542,7 @@
         Collects selected public Telegram channels and maps forwarding and linking relationships for influence and political communication analysis.<br>
         <sub>Target Input: Username; Keyword · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;9</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -562,7 +562,7 @@
         Provides a multi-module public-source investigation console for identity, infrastructure, media, geolocation, and cryptocurrency workflows.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;787</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;796</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -572,17 +572,7 @@
         Collects TikTok profile metadata, metrics, and avatars for supplied usernames and writes structured local reports through the Apify scraper API.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;127</strong></td>
-    </tr>
-    <tr>
-      <td align="right" valign="middle"></td>
-      <td align="center" valign="middle">│<br><img src=".github/assets/new-dot.svg" width="7" height="7" alt=""><br>│</td>
-      <td valign="middle">
-        <strong><a href="https://github.com/AndrewCTF/velocity">Velocity</a></strong><br>
-        Self-hosted situation console that fuses public aircraft, maritime, satellite, hazard, and conflict feeds with provenance, replay, and evidence capture.<br>
-        <sub>Target Input: Location; Aircraft ID; Event Data · Category: Geolocation</sub>
-      </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;159</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;132</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -602,10 +592,10 @@
         Provides an MCP server, CLI, and dashboard for cited multi-source global intelligence, geofenced monitoring, alerts, and situation briefs.<br>
         <sub>Target Input: Keyword; Location; Event Data · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,086</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,092</strong></td>
     </tr>
     <tr>
-      <td align="right" valign="middle"><strong>2026-08-13</strong><br><sub>6 projects</sub></td>
+      <td align="right" valign="middle"><strong>2026-08-13</strong><br><sub>5 projects</sub></td>
       <td align="center" valign="middle">│<br><img src=".github/assets/new-dot.svg" width="7" height="7" alt=""><br>│</td>
       <td valign="middle">
         <strong><a href="https://github.com/barretlee/agent-pulse">agent-pulse</a></strong><br>
@@ -622,7 +612,7 @@
         Aggregates live aviation, maritime, camera, seismic, wildfire, news, weather, space, cyber, sanctions, and public Telegram data in a real-time situational-awareness dashboard.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;11,851</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;11,936</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -632,7 +622,7 @@
         Coordinates AI-assisted reconnaissance, validation, remediation, and reporting workflows for authorized security testing.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,478</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,549</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -655,16 +645,6 @@
       <td align="right" valign="top"><strong>⭐&nbsp;344</strong></td>
     </tr>
     <tr>
-      <td align="right" valign="middle"></td>
-      <td align="center" valign="middle">│<br><img src=".github/assets/new-dot.svg" width="7" height="7" alt=""><br>│</td>
-      <td valign="middle">
-        <strong><a href="https://github.com/mwakidenis/WebCheck-OSINT">WebCheck-OSINT</a></strong><br>
-        Collects and presents public DNS, TLS, headers, hosting, network, technology, security, and performance data for a website.<br>
-        <sub>Target Input: Domain; URL · Category: Web</sub>
-      </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;353</strong></td>
-    </tr>
-    <tr>
       <td align="right" valign="middle"><strong>2026-08-12</strong><br><sub>2 projects</sub></td>
       <td align="center" valign="middle">│<br><img src=".github/assets/new-dot.svg" width="7" height="7" alt=""><br>│</td>
       <td valign="middle">
@@ -672,7 +652,7 @@
         Federates web, code, archive, news, WHOIS, security, and research search engines into one ranked result set.<br>
         <sub>Target Input: Keyword; URL; Domain; IP Address; CVE ID · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -682,7 +662,7 @@
         Provides 28 source-grounded skills for agent-led OSINT workflows, evidence grading, and investigative reporting.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;66</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;72</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"><strong>2026-07-16</strong><br><sub>87 projects</sub></td>
@@ -692,7 +672,7 @@
         Gives agents collection workflows for public content across multiple social and developer platforms.<br>
         <sub>Target Input: Username; URL · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;114,204</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;116,147</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -702,7 +682,7 @@
         Provides document ingestion, agentic search, ranking, citations, RAG, and MCP access.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,130</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,136</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -722,7 +702,7 @@
         Detects file types and extracts text and metadata from many document formats.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,155</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,171</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -732,7 +712,7 @@
         Creates self-hosted, durable archives of web pages and linked online material.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;29,083</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;29,129</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -742,7 +722,7 @@
         Captures selected web pages and browsing sessions into portable web archives.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,633</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,638</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -752,7 +732,7 @@
         Stores historical ADS-B observations and supports spatial, temporal, and aircraft filtering.<br>
         <sub>Target Input: Location; Aircraft ID · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;99</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;102</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -762,7 +742,7 @@
         Archives web pages, social posts, images, and videos from queued URLs.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,159</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,162</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -792,7 +772,7 @@
         Generates and searches spelling and transliteration variants of personal names.<br>
         <sub>Target Input: Name · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;56</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;55</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -802,7 +782,7 @@
         Collects and analyzes public GitHub repository, user, organization, and activity data.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,895</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,896</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -812,7 +792,7 @@
         Finds combinations of OpenStreetMap features based on their geographic proximity.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;218</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;222</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -832,7 +812,7 @@
         Lets AI agents navigate websites, interact with pages, and extract information.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;121,842</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;122,404</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -842,7 +822,7 @@
         Provides a collaborative platform for browser-based web archiving and replay.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;502</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;504</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -852,7 +832,7 @@
         Captures interactive websites as WARC and WACZ archives with replay quality checks.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,202</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,206</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -862,7 +842,7 @@
         Extracts and analyzes shoreline change from public satellite imagery.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;914</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;916</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -882,7 +862,7 @@
         Searches, visualizes, and compares Earth observation data from Copernicus services.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;95</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;96</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -892,7 +872,7 @@
         Crawls websites and produces structured, LLM-ready content and metadata.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;87,717</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;88,173</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -902,7 +882,7 @@
         Provides a scalable SDK for HTTP crawling and browser automation.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;26,525</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;26,618</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -922,7 +902,7 @@
         Runs iterative web searches, evaluates findings, and builds source-grounded research answers.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;19,919</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;19,950</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -932,7 +912,7 @@
         Parses PDFs, office files, HTML, images, and audio into structured document representations.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;70,920</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;71,228</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -942,7 +922,7 @@
         Exposes document conversion and structured extraction from files and URLs through MCP.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;802</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;807</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -952,7 +932,7 @@
         Detects and recognizes text in document images using deep-learning models.<br>
         <sub>Target Input: Image; Document · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;6,438</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6,444</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -972,7 +952,7 @@
         Creates and runs visual no-code web crawling and data extraction tasks.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;44,803</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;44,813</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -982,7 +962,7 @@
         Searches and downloads Earth observation products from multiple data providers.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;441</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;443</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -992,7 +972,7 @@
         Provides APIs for web search, scraping, crawling, and structured extraction.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;207,599</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;213,538</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1002,7 +982,7 @@
         Defines an investigative data model for entities, assets, documents, and relationships.<br>
         <sub>Target Input: Name; Organization Name; Dataset · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;309</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;312</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1012,7 +992,7 @@
         Applies machine-learning and computer-vision workflows to geospatial data.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,486</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,505</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1022,7 +1002,7 @@
         Provides open geospatial and remote-sensing analysis workflows.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,781</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;9,146</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1032,7 +1012,7 @@
         Recognizes user-defined entity types in unstructured text without task-specific retraining.<br>
         <sub>Target Input: Text · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,289</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,310</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1042,7 +1022,7 @@
         Collects structured place and business information from Google Maps.<br>
         <sub>Target Input: Organization Name; Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,349</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;8,525</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1052,7 +1032,7 @@
         Provides an alternative workflow for extracting business and place data from Google Maps.<br>
         <sub>Target Input: Organization Name; Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,971</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,998</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1062,7 +1042,7 @@
         Runs multi-agent web research and produces source-grounded reports with citations.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;30,878</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;31,006</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1072,7 +1052,7 @@
         Organizes cases, targets, findings, timelines, evidence hashes, and chain-of-custody records.<br>
         <sub>Target Input: Name; Organization Name; Event Data · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;76</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;77</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1082,7 +1062,7 @@
         Indexes investigative documents, runs OCR, and extracts people, organizations, and locations.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;783</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;784</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1122,7 +1102,7 @@
         Preserves bookmarked pages and stored copies for later reference and collaboration.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;20,508</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;20,574</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1142,7 +1122,7 @@
         Converts PDFs and other documents into Markdown, JSON, tables, and structured text.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;41,031</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;41,133</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1152,7 +1132,7 @@
         Converts common document and media formats into Markdown for analysis.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;198,037</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;199,108</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1162,7 +1142,7 @@
         Builds reusable web robots and structured data APIs through a visual interface.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;18,547</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;18,596</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1172,7 +1152,7 @@
         Extracts technical metadata from audio, video, image, and container formats.<br>
         <sub>Target Input: Video; Audio · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,076</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,081</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1192,7 +1172,7 @@
         Stores, correlates, analyzes, and shares structured threat intelligence and indicators.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;6,699</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6,718</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1202,7 +1182,7 @@
         Adds searchable OCR text layers to scanned PDF documents.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;35,379</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;35,441</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1222,7 +1202,7 @@
         Extracts text, tables, layout, and structured content from PDF documents.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;30,360</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;30,378</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1232,7 +1212,7 @@
         Provides an open toolkit for text detection and recognition in images and documents.<br>
         <sub>Target Input: Image; Document · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,498</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,502</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1252,7 +1232,7 @@
         Cleans, transforms, reconciles, and links inconsistent structured data.<br>
         <sub>Target Input: Dataset · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;12,117</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;12,128</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1262,7 +1242,7 @@
         Downloads, models, and analyzes street networks and other OpenStreetMap features.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,908</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,914</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1272,7 +1252,7 @@
         Performs multilingual OCR, document layout analysis, and structured text extraction.<br>
         <sub>Target Input: Image; Document · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;93,073</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;93,504</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1282,7 +1262,7 @@
         Analyzes PDFs through MCP while retaining page references, visual crops, and OCR provenance.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,078</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,084</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1312,7 +1292,7 @@
         Indexes, serves, and replays WARC web archives.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,718</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,720</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1322,7 +1302,7 @@
         Provides a complete desktop environment for geospatial data analysis and mapping.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;14,872</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;14,917</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1332,7 +1312,7 @@
         Replays WARC and WACZ web archives locally in a browser.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,016</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,018</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1342,7 +1322,7 @@
         Loads, transforms, composites, and exports meteorological satellite observations.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,216</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,217</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1352,7 +1332,7 @@
         Builds scraping pipelines that use language models to extract structured information.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;32,899</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;33,012</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1362,7 +1342,7 @@
         Provides adaptive web scraping, crawling, browser automation, and structured extraction.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;105,231</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;107,244</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1372,7 +1352,7 @@
         Implements a mature Python framework for crawling and extracting structured web data.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;65,549</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;65,705</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1382,7 +1362,7 @@
         Combines metadata, error-level, noise, clone, splice, and resampling analysis for images.<br>
         <sub>Target Input: Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,268</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,275</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1392,7 +1372,7 @@
         Performs probabilistic entity resolution and deduplication across imperfect records.<br>
         <sub>Target Input: Name; Organization Name; Dataset · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,596</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,610</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1402,7 +1382,7 @@
         Provides an SDK for agent-driven browser automation and page extraction.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;26,124</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;26,196</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1412,7 +1392,7 @@
         Runs a self-hosted browser API and sandbox for automated web operations.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,000</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;8,035</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1422,7 +1402,7 @@
         Creates incremental local archives of Telegram chats, media, and message history.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;258</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;261</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1442,7 +1422,7 @@
         Provides a multilingual optical character recognition engine.<br>
         <sub>Target Input: Image; Document · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;77,625</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;77,731</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1452,7 +1432,7 @@
         Supports collaborative search, annotation, and analysis across multiple event timelines.<br>
         <sub>Target Input: Event Data · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,453</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,459</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1462,7 +1442,7 @@
         Extracts main text, metadata, links, and document structure from web pages.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;7,164</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;7,267</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1472,7 +1452,7 @@
         Monitors news and RSS sources, tracks trends, stores history, and exposes MCP access.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;63,829</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;63,976</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1482,7 +1462,7 @@
         Provides an alternative Python client for collecting and interacting with public X data.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,788</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,796</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1492,7 +1472,7 @@
         Collects public X data through supported GraphQL endpoints with account-pool rotation.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,987</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,013</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1502,7 +1482,7 @@
         Normalizes documents and extracts elements for search, analytics, and RAG pipelines.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;15,775</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;15,807</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1512,7 +1492,7 @@
         Provides a self-hosted research interface that answers questions with linked sources.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;38,296</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;38,364</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1522,7 +1502,7 @@
         Runs multilingual speech recognition, translation, and language identification locally.<br>
         <sub>Target Input: Audio · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;113,427</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;113,828</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1532,7 +1512,7 @@
         Provides an efficient C and C++ implementation for local Whisper transcription.<br>
         <sub>Target Input: Audio · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;55,445</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;55,698</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1542,7 +1522,7 @@
         Adds word-level timestamps and speaker diarization to speech transcription.<br>
         <sub>Target Input: Audio · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;25,620</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;26,298</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1552,7 +1532,7 @@
         Exposes YouTube videos, channels, search results, comments, and transcripts through MCP.<br>
         <sub>Target Input: Username; Video · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;27</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;28</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"><strong>2026-07-15</strong><br><sub>50 projects</sub></td>
@@ -1562,7 +1542,7 @@
         Provides an open-source search application and interface for indexed onion services.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;799</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;801</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1572,7 +1552,7 @@
         Collects, crawls, processes, correlates, and analyzes unstructured information from Tor and other sources.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,062</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,069</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1582,7 +1562,7 @@
         Scans supported code and storage sources for secrets with configurable detection and validation.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,100</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,160</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1592,7 +1572,7 @@
         Records, monitors, and searches local camera feeds with on-device detection workflows.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,153</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,157</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1602,7 +1582,7 @@
         Adds object detection, tracking, notifications, summaries, and search to security-camera feeds.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,785</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,915</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1612,7 +1592,7 @@
         Provides self-hosted face detection, recognition, verification, and similarity search through a REST API.<br>
         <sub>Target Input: Name; Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,433</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;8,441</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1622,7 +1602,7 @@
         Crawls dark-web services, stores link and host data, and supports distributed collection workflows.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;242</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;243</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1642,7 +1622,7 @@
         Queries multiple onion search engines for keyword-matched hidden services.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;727</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;731</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1652,7 +1632,7 @@
         Analyzes camera feeds with local vision models, face recognition, re-identification, and configurable AI skills.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,145</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,149</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1662,7 +1642,7 @@
         Performs face verification, recognition, search, and facial attribute analysis.<br>
         <sub>Target Input: Name; Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;23,728</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;23,752</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1672,7 +1652,7 @@
         Saves accessible Discord chat history for offline preservation and review.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;594</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;595</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1692,7 +1672,7 @@
         Exports accessible Discord message history and rich media to local files.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;12,430</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;12,484</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1712,7 +1692,7 @@
         Recognizes and compares faces through a Python API and command-line interface.<br>
         <sub>Target Input: Name; Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;56,918</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;56,920</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1722,7 +1702,7 @@
         Records and analyzes local IP-camera streams with real-time object detection, tracking, and search.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;37,878</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;38,071</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1732,7 +1712,7 @@
         Downloads image galleries and media collections from supported websites.<br>
         <sub>Target Input: Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;591</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;604</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1742,7 +1722,7 @@
         Scans Git repositories and other inputs for hardcoded secrets and credentials.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;31,282</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;31,450</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1772,7 +1752,7 @@
         Probes web targets at scale and reports HTTP, TLS, technology, and response metadata.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10,646</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10,674</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1782,7 +1762,7 @@
         Performs face detection, recognition, matching, and broader human analysis in browsers and Node.js.<br>
         <sub>Target Input: Name; Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,396</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,401</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1802,7 +1782,7 @@
         Performs face detection, alignment, recognition, and embedding analysis across multiple runtimes.<br>
         <sub>Target Input: Name; Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;30,286</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;30,341</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1812,7 +1792,7 @@
         Runs local video monitoring, recording, motion analysis, and event capture for RTSP camera streams.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,134</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,135</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1832,7 +1812,7 @@
         Provides web-based multi-camera monitoring, motion detection, recording, and review.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,732</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,734</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1872,7 +1852,7 @@
         Finds publicly accessible IP-camera streams through public directories and web-search queries.<br>
         <sub>Target Input: Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;256</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;255</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1892,7 +1872,7 @@
         Sends images to multiple reverse-image search engines from Chrome, Edge, and Safari.<br>
         <sub>Target Input: Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,836</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,842</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1902,7 +1882,7 @@
         Aggregates results from multiple search services in a self-hosted metasearch engine.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;39,803</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;40,043</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1912,7 +1892,7 @@
         Records camera streams and applies local object detection through a web video-management interface.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;364</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;365</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1922,7 +1902,7 @@
         Checks Tor health, rotates identity, searches onion engines, fetches known services, and exposes optional agent-assisted analysis.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;21</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;22</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1942,7 +1922,7 @@
         Searches phone-number variations across public engines and correlates identity clues.<br>
         <sub>Target Input: Phone Number · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;145</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;146</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1962,7 +1942,7 @@
         Crawls websites to extract email addresses, phone numbers, and social profile links.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;380</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;379</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1972,7 +1952,7 @@
         Collects TikTok search, user, tag, and media data through SerpAPI and Apify.<br>
         <sub>Target Input: Username; Video · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;103</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;105</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1982,7 +1962,7 @@
         Re-identifies people across images and camera views with pretrained models and training tools.<br>
         <sub>Target Input: Name; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,950</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,952</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -1992,7 +1972,7 @@
         Finds, verifies, and analyzes exposed credentials across supported code and storage sources.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;29,591</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;29,813</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2002,7 +1982,7 @@
         Uses vision-language models to monitor camera feeds and search recorded frames with natural language.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,518</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,519</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2022,7 +2002,7 @@
         Analyzes local camera feeds with motion, object, face, and license-plate detection.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,735</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,746</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2052,7 +2032,7 @@
         Monitors, records, and reviews IP, USB, and analog camera feeds.<br>
         <sub>Target Input: Image; Video · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,998</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6,004</strong></td>
     </tr>
   </tbody>
 </table>
@@ -2122,7 +2102,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Lets investigators search documents and structured data for people and companies.<br>
         <sub>Target Input: Organization Name · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,515</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,517</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2132,7 +2112,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches for accounts associated with a username across hundreds of platforms.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,862</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,969</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2142,7 +2122,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Tracks on-chain activity and market signals through a Telegram interface.<br>
         <sub>Target Input: Crypto Address · Category: Cryptocurrency</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;189</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;190</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2152,7 +2132,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Maps external assets and discovers domains from multiple data sources.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;15,552</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;15,577</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2162,7 +2142,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Packages extensive offensive, defensive, CTI, forensics, and reconnaissance procedures.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;36,624</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;36,972</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2172,7 +2152,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Makes Apify Actors and public web data collection available to compatible agents.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;17,557</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;18,561</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2182,7 +2162,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides searchable Reddit archives through data dumps, an API, and a web interface.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,908</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,958</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2192,7 +2172,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines multiple information gathering modules in a command-line toolkit.<br>
         <sub>Target Input: Keyword · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,361</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,381</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2202,7 +2182,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Orchestrates long-running research, cross-model review, experiments, and evidence capture.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;19,652</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;20,177</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2212,7 +2192,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides local document intelligence, retrieval, and relationship analysis for investigations.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;508</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;509</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2222,7 +2202,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Reports ASN, BGP, geolocation, reputation, and routing information for IPs.<br>
         <sub>Target Input: IP Address; ASN · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,954</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,956</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2232,7 +2212,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Maps organizations and ASNs to their advertised network ranges.<br>
         <sub>Target Input: IP Address; CIDR; ASN · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,157</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,159</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2252,7 +2232,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Recursively discovers internet-facing assets through modular scan events.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;11,184</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;11,364</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2262,7 +2242,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Packages hundreds of investigation resources by geolocation, media, identity, transport, and conflict use case.<br>
         <sub>Target Input: - · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;12</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2272,7 +2252,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Exports Bitcoin-family blockchain data into analysis-friendly formats.<br>
         <sub>Target Input: Crypto Address · Category: Cryptocurrency</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;462</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;461</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2292,7 +2272,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches social platforms for accounts linked to a username or email.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10,252</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10,361</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2302,7 +2282,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Crawls a web application to collect intelligence and identify reachable paths.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,844</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,845</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2322,7 +2302,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Adds Brave web, news, image, video, and local search to MCP clients.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,588</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,603</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2332,7 +2312,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Connects agents to search, browsing, scraping, and public web datasets.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,734</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,741</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2342,7 +2322,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Crawls domains and extracts endpoints, secrets, tokens, and file references.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,847</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,971</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2352,7 +2332,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Monitors web pages and records content changes over time.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;35,980</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;36,146</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2372,7 +2352,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Organizes authorized bug-bounty reconnaissance, testing, validation, and reporting.<br>
         <sub>Target Input: Domain; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;6,044</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6,116</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2382,7 +2362,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Adds structured web reconnaissance and vulnerability-hunting methodology.<br>
         <sub>Target Input: Domain; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;19,168</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;29,742</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2392,7 +2372,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Automates the authorized pentest lifecycle from initial recon to exploit-chain reports.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;33</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;34</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2402,7 +2382,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Adds structured external reconnaissance methods, dorks, validators, and reporting guidance.<br>
         <sub>Target Input: Domain; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,127</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,202</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2422,7 +2402,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides red-team and security research playbooks for Claude-based workflows.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;11,430</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;11,739</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2432,7 +2412,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Includes research, security, market analysis, compliance, and evidence-oriented agent skills.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;30,332</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;30,694</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2442,7 +2422,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Covers source verification, public records, FOIA work, scraping, and newsroom research.<br>
         <sub>Target Input: URL; Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;459</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;468</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2452,7 +2432,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Enumerates public cloud resources associated with organization keywords.<br>
         <sub>Target Input: Organization Name · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,167</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,174</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2462,7 +2442,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Looks for origin IP addresses hidden behind Cloudflare.<br>
         <sub>Target Input: Domain; IP Address · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;658</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;659</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2472,7 +2452,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Identifies websites using a company&#x27;s technology and classifies the resulting evidence.<br>
         <sub>Target Input: Organization Name; URL · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2482,7 +2462,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Extracts employee names from public LinkedIn search results.<br>
         <sub>Target Input: Name; Organization Name · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,650</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,658</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2492,7 +2472,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Watches multiple public intelligence sources and reports relevant changes.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;12,249</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;12,274</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2502,7 +2482,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Supplies agent workflows for CTF categories including OSINT, forensics, and web investigation.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,768</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,821</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2512,7 +2492,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Guides structured cyber threat intelligence and OSINT collection with confidence scoring.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;627</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;630</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2522,7 +2502,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Correlates CVE, EPSS, KEV, Shodan, VirusTotal, and related security intelligence.<br>
         <sub>Target Input: CVE ID · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,787</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,799</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2532,7 +2512,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Extracts observables from unstructured input and checks them across CTI services.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;704</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;705</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2542,7 +2522,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs agent-assisted offensive security with recon, testing, and evidence workflows.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,697</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,823</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2552,7 +2532,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs first-pass keyword discovery across dark-web search engines and saves result sets for later review.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,826</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,833</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2562,7 +2542,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Organizes autonomous research into composable campaigns, strategies, tactics, and procedures.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;520</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;539</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2572,7 +2552,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Compares public posting history and behavioral timing patterns.<br>
         <sub>Target Input: Name · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;369</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;367</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2582,7 +2562,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs iterative web research and synthesis with configurable models and MCP access.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,687</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,690</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2602,7 +2582,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Connects several deep-research agents and model providers through one MCP interface.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;117</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;118</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2642,7 +2622,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Generates likely DNS name permutations for further discovery.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,083</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,082</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2652,7 +2632,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Generates and evaluates look-alike domains for phishing and impersonation research.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,787</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,799</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2662,7 +2642,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs high-volume DNS queries and filters resolved records.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,928</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,934</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2672,7 +2652,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides a web toolkit for DNS, certificate, hosting, and domain analysis.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,562</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,563</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2692,7 +2672,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides a graphical interface for cross-platform username searches.<br>
         <sub>Target Input: Username · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;732</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;734</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2702,7 +2682,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Identifies company employees appearing in credential leak data.<br>
         <sub>Target Input: Organization Name · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;807</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;809</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2712,7 +2692,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides semantic web search, content retrieval, and research discovery through Exa.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,264</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,284</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2732,7 +2712,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Reads and writes metadata embedded in images and other file formats.<br>
         <sub>Target Input: Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,296</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,336</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2752,7 +2732,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides an open-source workflow for face-based image search.<br>
         <sub>Target Input: Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;344</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;353</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2762,7 +2742,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Creates favicon hashes for finding related websites through internet search engines.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,321</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,323</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2772,7 +2752,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects headers, DNS records, subdomains, and related web intelligence.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,060</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,065</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2792,7 +2772,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Discovers and monitors domains and subdomains from multiple sources.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,835</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,845</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2802,7 +2782,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Gives agents web search, crawling, scraping, extraction, and structured research tools.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;7,889</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;7,957</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2812,7 +2792,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Explores investigation entities and enrichments in a local graph-based workspace.<br>
         <sub>Target Input: Name; Organization Name · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10,238</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10,281</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2822,7 +2802,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects known URLs from public archives and threat intelligence sources.<br>
         <sub>Target Input: URL · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,181</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,189</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2842,7 +2822,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Uses assisted image analysis to estimate where a photograph was taken.<br>
         <sub>Target Input: Location; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,168</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,171</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2872,7 +2852,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Manages people, relationships, evidence, and investigation notes locally.<br>
         <sub>Target Input: Name · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;968</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;972</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2882,7 +2862,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects public information associated with Google accounts and identifiers.<br>
         <sub>Target Input: Name · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;19,891</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;19,929</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2902,7 +2882,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches GitHub at scale for exposed secrets and dork matches.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,475</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,476</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2912,7 +2892,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Correlates public GitHub account data for identity-focused investigations.<br>
         <sub>Target Input: Name; Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,037</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,041</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2932,7 +2912,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Monitors public GitHub activity for exposed credentials and service tokens.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,472</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,473</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2952,7 +2932,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs GitHub search queries intended to locate exposed sensitive data.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,311</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,312</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2972,7 +2952,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects public intelligence about GitHub users and repositories.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;267</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;270</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -2982,7 +2962,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Uses public GitHub APIs for account, repository, and contribution analysis.<br>
         <sub>Target Input: Username; Repository URL · Category: Code Repositories</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;188</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;189</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3002,7 +2982,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Maps conflicts, military bases, and historical geopolitical data.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,877</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,884</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3012,7 +2992,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Uses search-engine results to enumerate web paths, files, and parameters.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,592</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,599</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3022,7 +3002,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Uses Google Search and browser automation for multi-step cited research.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;262</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;263</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3032,7 +3012,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches for a person&#x27;s digital footprint across hundreds of websites.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,922</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,935</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3042,7 +3022,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides interactive exploration of cryptocurrency transactions and entities.<br>
         <sub>Target Input: Crypto Address · Category: Cryptocurrency</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;143</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;144</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3072,7 +3052,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches breach sources and local datasets for email-related records.<br>
         <sub>Target Input: Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,389</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,399</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3082,7 +3062,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Covers reconnaissance, web and network security, forensics, reversing, and authorized research.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,684</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,787</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3092,7 +3072,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Makes a large catalogue of pentest and OSINT tools discoverable and runnable by Claude.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,184</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,190</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3102,7 +3082,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Crawls web applications to discover endpoints, assets, and linked resources.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,174</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,173</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3112,7 +3092,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides command-line queries for open-source and threat intelligence indicators.<br>
         <sub>Target Input: IP Address · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,299</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,301</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3122,7 +3102,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Structures company due diligence, background checks, vendor risk, and privacy review.<br>
         <sub>Target Input: Name; Organization Name · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;13</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;14</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3132,7 +3112,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Connects agents to a large collection of security and reconnaissance tools.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;13,846</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;14,015</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3142,7 +3122,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Checks whether an email address is registered with supported online services.<br>
         <sub>Target Input: Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;15,742</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;15,811</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3152,7 +3132,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Performs local image and digital evidence analysis.<br>
         <sub>Target Input: Image · Category: Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,177</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,188</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3162,7 +3142,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Discovers hostnames associated with supplied IP addresses.<br>
         <sub>Target Input: IP Address · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,178</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,179</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3182,7 +3162,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects and indexes Telegram channel and group activity.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,689</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,693</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3202,7 +3182,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Tracks public Instagram profile changes, activity, and captured content.<br>
         <sub>Target Input: Username; Image · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,612</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,618</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3212,7 +3192,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Downloads Instagram posts, captions, profile data, and related metadata.<br>
         <sub>Target Input: Name; Username; Image · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;13,992</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;14,038</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3222,7 +3202,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects Instagram profile, media, relationship, and timeline data through interchangeable backends.<br>
         <sub>Target Input: Username; Image · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;146</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;155</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3252,7 +3232,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Orchestrates threat intelligence analyzers and connectors at scale.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,829</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,838</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3262,7 +3242,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Queries IP geolocation, ASN, privacy, and network data from the command line.<br>
         <sub>Target Input: IP Address; ASN · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,226</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,236</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3272,7 +3252,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Builds searchable network intelligence from active and passive observations.<br>
         <sub>Target Input: IP Address · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,227</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,235</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3292,7 +3272,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Enumerates subdomains and resolves related DNS information.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,210</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,212</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3302,7 +3282,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Researches recent discussion across social platforms, communities, prediction markets, and the web.<br>
         <sub>Target Input: Username; URL · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;73,242</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;78,013</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3312,7 +3292,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Performs passive leak enumeration across multiple breach sources.<br>
         <sub>Target Input: Username; Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;613</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;615</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3352,7 +3332,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Generates possible corporate usernames from public LinkedIn employee data.<br>
         <sub>Target Input: Name; Organization Name · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,914</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,923</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3382,7 +3362,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Represents investigation entities and relationships in an extensible visual workspace.<br>
         <sub>Target Input: Name; Organization Name · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;500</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;499</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3402,7 +3382,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Builds username-based account reports across thousands of sites.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;41,201</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;41,466</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3412,7 +3392,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Clusters identities and checks service usage and breach references for emails.<br>
         <sub>Target Input: Name; Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,828</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,859</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3422,7 +3402,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Finds existing email addresses derived from a nickname.<br>
         <sub>Target Input: Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;968</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;970</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3432,7 +3412,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Adds Maltego transforms for Telegram channels, groups, users, and messages.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;603</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;604</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3442,7 +3422,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Normalizes malware sandbox verdicts, IOCs, artifacts, and ATT&amp;CK mappings.<br>
         <sub>Target Input: File; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;37</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;38</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3462,7 +3442,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Finds profile links through search engines and extensible analysis plugins.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;331</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;333</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3472,7 +3452,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Exposes look-alike domain discovery for phishing and impersonation investigations.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;51</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;52</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3482,7 +3462,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Exposes Maigret username searches and public account discovery through MCP.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;274</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;276</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3492,7 +3472,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines multiple search, AI search, and content-processing providers behind MCP.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;359</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;358</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3512,7 +3492,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Correlates IP, ASN, domain, and network data without mandatory API keys.<br>
         <sub>Target Input: IP Address; ASN · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,873</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,879</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3522,7 +3502,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Aggregates search queries across threat intelligence services.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;948</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;951</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3532,7 +3512,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides read-only access to MISP threat intelligence events and attributes.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;16</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;17</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3542,7 +3522,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Adds browser searches for URLs, hashes, IP addresses, and other indicators.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,893</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,898</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3552,7 +3532,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines multiple identity, domain, phone, and social investigation modules.<br>
         <sub>Target Input: Name; Username; Phone Number; Domain · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,441</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,461</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3572,7 +3552,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Supports investigative journalism, FOIA work, corporate research, verification, and editorial review.<br>
         <sub>Target Input: Organization Name; Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;11</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3602,7 +3582,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Connects AI agents to NotebookLM for cited source ingestion, querying, and synthesis.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;6,561</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6,638</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3612,7 +3592,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Uses NotebookLM for source-grounded research, synthesis, and content preparation.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;503</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;508</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3622,7 +3602,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Gives agents programmatic, source-grounded access to NotebookLM research workflows.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;20,350</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;20,442</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3632,7 +3612,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Automates identity pivots and risk analysis across public sources.<br>
         <sub>Target Input: Name; Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;340</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;344</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3682,7 +3662,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines numerous sources and methods for subdomain discovery.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10,159</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10,171</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3692,7 +3672,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Adds Tor search, hidden-service retrieval, crawling, and export workflows to OpenClaw.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;106</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;121</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3702,7 +3682,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches, extracts, and links entities across large document collections.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,235</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,237</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3712,7 +3692,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Queries OpenAlex works, authors, institutions, concepts, and citation relationships.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;61</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;63</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3722,7 +3702,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Organizes cyber threat intelligence in a graph-based analysis platform.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;10,429</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;10,472</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3732,7 +3712,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines OSINT tools in an interactive agent, command-line interface, and MCP server.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,964</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,980</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3762,7 +3742,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Builds searchable data on sanctions, entities, and persons of interest.<br>
         <sub>Target Input: Organization Name · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;882</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;887</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3782,7 +3762,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines OSINT playbooks, agent instructions, report templates, and MCP tool definitions.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;54</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;59</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3792,7 +3772,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides guided people, domain, organization, breach, and evidence-analysis workflows.<br>
         <sub>Target Input: Name; Organization Name; Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;69</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;73</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3802,7 +3782,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Orchestrates Holehe, Sherlock, and GHunt for person-focused investigations.<br>
         <sub>Target Input: Name; Username; Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;15</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;16</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3812,7 +3792,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Guides geolocation, source verification, entity profiling, and social-media investigation.<br>
         <sub>Target Input: Name; Username; Location; Image · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;7</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3842,7 +3822,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Organizes investigation data and geographic findings on an interactive map.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;684</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;687</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3872,7 +3852,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs phased people research with source grading, correlation, and report generation.<br>
         <sub>Target Input: Name · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;170</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;174</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3892,7 +3872,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides an interactive interface for collecting information from Instagram profiles.<br>
         <sub>Target Input: Name; Username; Image · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;15,835</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;15,974</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3902,7 +3882,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Maps Instagram followers and relationships in Neo4j for network analysis.<br>
         <sub>Target Input: Username; Image · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;983</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;984</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3922,7 +3902,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects public social activity and uses configurable language models to produce analytical reports.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;108</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;109</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3932,7 +3912,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Combines link graphs, timelines, notes, and assisted investigation features.<br>
         <sub>Target Input: Name; Organization Name; Event Data · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;629</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;630</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3942,7 +3922,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Mines web archives for URLs containing useful parameters.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,214</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,217</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3952,7 +3932,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Exposes security tools, specialist agents, and deterministic probes through CLI and MCP.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,847</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,863</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3962,7 +3942,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Supplies specialized subagents for recon analysis, exploit research, detection, and reporting.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,488</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,500</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3972,7 +3952,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects and correlates publicly available information about phone numbers.<br>
         <sub>Target Input: Phone Number · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;18,657</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;18,721</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -3982,7 +3962,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Crawls a supplied URL to collect links and related open-source data.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;13,382</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;13,438</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4002,7 +3982,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Aggregates several public phone number investigation methods.<br>
         <sub>Target Input: Phone Number · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,256</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,261</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4022,7 +4002,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches breach data for passwords associated with an email address.<br>
         <sub>Target Input: Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,685</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,684</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4052,7 +4032,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides field-oriented recon, dorking, secret discovery, asset mapping, and testing playbooks.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,398</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,409</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4062,7 +4042,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Organizes modular open-source intelligence collection in a command-line framework.<br>
         <sub>Target Input: Name; Organization Name; Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;6,067</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;6,074</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4072,7 +4052,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Orchestrates domain reconnaissance, asset collection, and follow-up checks.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,407</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;8,423</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4082,7 +4062,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Supports structured Reddit discovery, thread collection, and community research.<br>
         <sub>Target Input: Username; URL · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;267</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;273</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4092,7 +4072,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Extracts media metadata, maps coordinates, and reconstructs event timelines.<br>
         <sub>Target Input: Location; Coordinates; Image · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;237</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;238</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4102,7 +4082,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Connects agents to reverse engineering, malware, forensics, and vulnerability research tools.<br>
         <sub>Target Input: File; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;225</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;226</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4112,7 +4092,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Unifies web, social, news, academic, and entity-search sources behind MCP.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;141</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;142</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4122,7 +4102,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Refines queries, filters dark-web search results, and saves assisted investigation summaries.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;8,085</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;8,158</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4142,7 +4122,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides reusable scientific research workflows and access patterns for public databases.<br>
         <sub>Target Input: Document; Dataset · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;58,204</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;59,060</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4152,7 +4132,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Manages distributed asset discovery, monitoring, and exposure analysis.<br>
         <sub>Target Input: Domain; IP Address · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,651</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,755</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4172,7 +4152,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Aggregates phone number searches and produces investigation reports.<br>
         <sub>Target Input: Phone Number · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,178</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,195</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4182,7 +4162,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Offers a multi-purpose OSINT toolkit through a web interface.<br>
         <sub>Target Input: Keyword · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;894</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;897</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4202,7 +4182,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Tracks aircraft, satellites, seismic events, and other global activity.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;11,623</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;11,764</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4212,7 +4192,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Estimates possible locations from the geometry of shadows in an image.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;631</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;633</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4222,7 +4202,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Checks a username across many social networks.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;116,170</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;119,555</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4232,7 +4212,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides device search, IP reconnaissance, DNS, CPE, and CVE intelligence.<br>
         <sub>Target Input: Domain; IP Address · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;192</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;193</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4272,7 +4252,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches PubMed and retrieves biomedical article metadata and abstracts.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;171</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;172</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4282,7 +4262,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Saves a complete web page as one file for preservation and later analysis.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;22,987</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;23,045</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4292,7 +4272,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides a semi-automatic OSINT framework with installable modules.<br>
         <sub>Target Input: - · Category: Investigation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,570</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,577</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4302,7 +4282,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Retrieves public account details associated with Snapchat usernames.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;371</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;372</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4312,7 +4292,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches for username usage across a large collection of websites.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;4,075</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;4,078</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4322,7 +4302,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Searches and analyzes profiles across numerous social platforms.<br>
         <sub>Target Input: Name; Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;24,607</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;24,651</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4332,7 +4312,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Converts profile URLs into structured identity records across many platforms.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,143</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,146</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4342,7 +4322,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Retrieves selected public information associated with an Instagram account.<br>
         <sub>Target Input: Username; Image · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;462</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;465</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4352,7 +4332,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Automates multi-source OSINT collection and attack-surface mapping.<br>
         <sub>Target Input: Email; Domain; IP Address · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;24,875</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;25,123</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4372,7 +4352,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Finds mutual friends between public Steam profiles.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;108</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;110</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4392,7 +4372,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Finds subdomains and exposed data referenced in JavaScript files.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,909</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,913</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4402,7 +4382,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Performs low-impact subdomain discovery across multiple sources.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;813</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;815</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4412,7 +4392,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Enumerates subdomains using passive online sources.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;14,851</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;14,900</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4422,7 +4402,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Enumerates subdomains and related targets from public sources.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;980</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;982</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4432,7 +4412,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects and analyzes open-source information for situational awareness.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,246</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,249</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4442,7 +4422,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Exposes search, extraction, crawling, mapping, and research functions from Tavily.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,497</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,507</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4462,7 +4442,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Checks whether supplied phone numbers are connected to Telegram accounts.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,928</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,939</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4472,7 +4452,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Finds related Telegram channels through CLI and Maltego interfaces.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;202</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;204</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4502,7 +4482,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects and analyzes public Telegram chat data.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,262</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,271</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4512,7 +4492,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides a modular framework for researching Telegram entities.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,335</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,338</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4522,7 +4502,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects Telegram channel information and supports repeatable investigation tasks.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;540</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;543</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4532,7 +4512,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects names, email addresses, subdomains, and hosts from public sources.<br>
         <sub>Target Input: Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;18,393</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;18,492</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4542,7 +4522,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Extracts and routes threat indicators from public information feeds.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;933</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;935</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4552,7 +4532,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Coordinates scope-aware agents across recon, exploitation, DFIR, and final reporting.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;101</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;102</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4562,7 +4542,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Provides a multi-target information gathering toolkit.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,217</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,237</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4572,7 +4552,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Crawls a known onion service and exports its link tree for structure mapping.<br>
         <sub>Target Input: URL; Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,227</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,261</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4582,7 +4562,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Extracts Telegram bot, chat, and user information from tokens and identifiers.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;883</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;884</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4592,7 +4572,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Covers security reconnaissance, bug bounty, AI threat testing, validation, and reporting.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;633</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;640</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4612,7 +4592,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Queries internet search engines for exposed hosts matching a search.<br>
         <sub>Target Input: IP Address · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,121</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,131</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4632,7 +4612,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Passively collects URLs associated with a target.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;924</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;925</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4642,7 +4622,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Finds URLs exposed through public URL-shortening services.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,702</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,704</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4652,7 +4632,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Extracts URLs from public web archives for later analysis.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;194</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;195</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4662,7 +4642,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs username and email discovery checks across many services.<br>
         <sub>Target Input: Username; Email · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;5,732</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;5,788</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4672,7 +4652,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Generates likely username permutations from names and naming patterns.<br>
         <sub>Target Input: Username · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,502</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,508</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4702,7 +4682,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Queries files, URLs, domains, IPs, and related security-analysis records.<br>
         <sub>Target Input: Domain; IP Address; URL; File; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;156</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;157</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4712,7 +4692,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs a self-hosted pipeline for dark-web collection, extraction, correlation, and graph analysis.<br>
         <sub>Target Input: Onion Service · Category: Dark Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,098</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,113</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4722,7 +4702,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Orchestrates information gathering, vulnerability analysis, exploitation, and reporting.<br>
         <sub>Target Input: Domain; IP Address; URL · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,957</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,988</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4742,7 +4722,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects, enriches, and searches cyber threat intelligence with assisted analysis.<br>
         <sub>Target Input: Domain; IP Address; URL; File Hash · Category: Threat Intelligence</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,454</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,459</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4762,7 +4742,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Compares current and archived web pages for content and visual changes.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4772,7 +4752,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Downloads archived versions of a URL from the Wayback Machine.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;3,242</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;3,249</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4792,7 +4772,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Collects archived URLs and responses from several public sources.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,802</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,805</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4822,7 +4802,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Produces a broad technical and open-source intelligence report for a website.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;35,581</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;35,685</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4842,7 +4822,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Unifies geopolitical news, infrastructure, and event monitoring in one dashboard.<br>
         <sub>Target Input: Location · Category: Geolocation</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;91,101</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;91,359</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4852,7 +4832,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Retrieves public X posts, replies, timelines, and articles without login.<br>
         <sub>Target Input: Username · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,014</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,019</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4862,7 +4842,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Runs phone, email, domain, VIN, and identity-oriented lookup modules.<br>
         <sub>Target Input: Name; Email; Phone Number; Domain · Category: Infrastructure</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,919</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,938</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4882,7 +4862,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Discovers URLs for a domain through passive public sources.<br>
         <sub>Target Input: URL · Category: Web</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;735</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;737</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4892,7 +4872,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Archives public YouTube channels, videos, and metadata for local analysis.<br>
         <sub>Target Input: Name; Username; Video · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;2,194</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;2,192</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4902,7 +4882,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Downloads public video, audio, subtitles, comments, and metadata from supported platforms.<br>
         <sub>Target Input: Username; Video · Category: Social Media</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;210,161</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;211,843</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4912,7 +4892,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Aggregates public information associated with an email address.<br>
         <sub>Target Input: Email · Category: Identity</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;1,101</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;1,105</strong></td>
     </tr>
     <tr>
       <td align="right" valign="middle"></td>
@@ -4932,7 +4912,7 @@ These projects predate reliable per-entry addition tracking. They are listed alp
         Connects Zotero collections to source-grounded research and agent workflows.<br>
         <sub>Target Input: Document · Category: Documents &amp; Records</sub>
       </td>
-      <td align="right" valign="top"><strong>⭐&nbsp;74</strong></td>
+      <td align="right" valign="top"><strong>⭐&nbsp;75</strong></td>
     </tr>
   </tbody>
 </table>
